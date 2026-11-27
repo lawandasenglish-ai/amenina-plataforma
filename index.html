@@ -320,6 +320,58 @@ html,body{height:100%;font-family:var(--font-sans);background:var(--cbg);color:v
   .jogo-ico{width:48px;height:48px;font-size:26px;}
   .jogo-tit{font-size:13px;}
 }
+
+/* ══ TEMA DE NATAL (tudo escopado em body.natal; desliga sozinho em 10/01/2027) ══ */
+body.natal #screen-login{background:linear-gradient(rgba(30,6,12,.45),rgba(30,6,12,.72)),url(natal/arvore.jpg) center/cover no-repeat,#461017;}
+body.natal #screen-login::before,body.natal #screen-login::after{display:none;}
+body.natal .login-box{margin-top:48px;padding-top:64px;background:rgba(253,251,246,.95);box-shadow:0 32px 80px rgba(0,0,0,.45),0 0 0 1px rgba(212,175,55,.45);}
+body.natal .login-box::before{content:'';position:absolute;top:-56px;left:50%;width:112px;height:120px;transform:translateX(-50%);background:url(natal/laco.webp) center/contain no-repeat;pointer-events:none;filter:drop-shadow(0 6px 8px rgba(0,0,0,.35));}
+body.natal .login-tagline{color:var(--cr);font-weight:700;}
+body.natal .sb-top{position:relative;}
+body.natal .sb-top::after{content:'';position:absolute;top:6px;right:8px;width:34px;height:36px;background:url(natal/laco.webp) center/contain no-repeat;pointer-events:none;}
+body.natal #page-title::before{content:'🎄 ';}
+body.natal .alu-topbar{border-bottom:2px solid #d4af37;}
+body.natal .alu-tab.active{border-color:#d4af37;box-shadow:0 0 0 2px rgba(212,175,55,.35);}
+body.natal .alu-hero{position:relative;overflow:hidden;border:1px solid rgba(212,175,55,.55);}
+body.natal .alu-hero::after{content:'';position:absolute;top:-6px;right:14px;width:74px;height:98px;background:url(natal/sino.webp) center/contain no-repeat;opacity:.95;pointer-events:none;}
+body.natal .alu-hero::before{content:'';position:absolute;top:-4px;right:96px;width:46px;height:60px;background:url(natal/bola.webp) center/contain no-repeat;opacity:.9;pointer-events:none;}
+#nat-carta{position:fixed;inset:0;z-index:6000;background:rgba(30,6,12,.78);display:flex;align-items:center;justify-content:center;padding:16px;animation:natFade .4s ease;}
+@keyframes natFade{from{opacity:0}to{opacity:1}}
+#nat-carta .nc-box{background:#f4f0ec;border-radius:18px;max-width:420px;width:100%;text-align:center;padding:14px 14px 20px;box-shadow:0 30px 80px rgba(0,0,0,.5);border:2px solid #d4af37;max-height:94vh;overflow:auto;}
+#nat-carta img{width:100%;max-width:360px;height:auto;display:block;margin:0 auto;border-radius:10px;}
+#nat-carta .nc-txt{font-family:var(--font-serif);font-size:17px;color:var(--cr);margin:6px 0 12px;}
+#nat-carta .nc-btn{background:var(--cr);color:var(--ccream);border:none;border-radius:99px;padding:11px 26px;font-size:14px;font-weight:700;cursor:pointer;font-family:var(--font-sans);}
+#nat-mute{position:fixed;right:12px;bottom:12px;z-index:5900;background:var(--cr);color:#fff;border:2px solid #d4af37;border-radius:99px;padding:6px 11px;font-size:12px;opacity:.9;font-weight:700;cursor:pointer;font-family:var(--font-sans);box-shadow:0 6px 18px rgba(0,0,0,.3);}
+/* calendário de dezembro (aluno) */
+.nat-cal{background:var(--ccard);border:1px solid rgba(212,175,55,.6);border-radius:16px;padding:18px;margin-bottom:14px;position:relative;overflow:hidden;}
+.nat-cal-top{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;border-bottom:1px solid rgba(121,20,40,.25);padding-bottom:10px;margin-bottom:12px;padding-right:70px;}
+.nat-cal-top h3{font-family:var(--font-serif);font-size:30px;color:var(--cr);font-weight:400;line-height:1;}
+.nat-cal-top span{font-family:var(--font-serif);font-style:italic;font-size:20px;color:var(--crose);}
+.nat-cal-bola{position:absolute;top:-4px;right:12px;width:44px;height:56px;background:url(natal/bola2.webp) center/contain no-repeat;}
+.nat-cal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;}
+.nat-cal-dow{font-size:9px;letter-spacing:.14em;color:var(--crose);text-align:center;font-weight:700;padding:2px 0 4px;}
+.nat-d{position:relative;background:#fff;border:1px solid rgba(121,20,40,.12);border-radius:8px;min-height:44px;padding:5px 6px;font-family:var(--font-serif);font-size:16px;color:var(--cd);}
+.nat-d.dom{color:var(--crose);}
+.nat-d.rec{background:var(--cr);color:#fff;border-color:var(--cr);}
+.nat-d.jan{background:#f7c6d3;color:var(--cr);border-color:#f7c6d3;}
+.nat-d small{display:block;font-family:var(--font-sans);font-size:7px;letter-spacing:.12em;text-transform:uppercase;opacity:.85;margin-top:1px;}
+.nat-d.rec::after{content:'✦';position:absolute;top:3px;right:5px;font-size:8px;opacity:.8;}
+.nat-d .nat-aula{position:absolute;bottom:4px;right:5px;width:7px;height:7px;border-radius:50%;background:#f0c24b;box-shadow:0 0 0 1.5px rgba(0,0,0,.15);}
+.nat-d.vazio{background:transparent;border-color:transparent;}
+.nat-rec-banner{margin-top:12px;background:var(--cr);color:#fff;border-radius:14px;padding:14px 16px;display:flex;gap:16px;align-items:center;flex-wrap:wrap;}
+.nat-rec-banner .nr-a{font-size:9px;letter-spacing:.16em;text-transform:uppercase;opacity:.8;}
+.nat-rec-banner .nr-b{font-family:var(--font-serif);font-size:26px;line-height:1.1;}
+.nat-rec-banner .nr-c{font-size:13px;line-height:1.45;flex:1;min-width:180px;border-left:1px solid rgba(255,255,255,.3);padding-left:16px;}
+.nat-aviso{margin-top:10px;background:#fff7e0;border:1px solid #e6c866;border-radius:12px;padding:12px 14px;font-size:13px;line-height:1.5;color:var(--cd);}
+@media(max-width:600px){
+  .nat-cal{padding:12px;}
+  .nat-cal-top h3{font-size:24px;}
+  .nat-d{min-height:38px;font-size:14px;padding:4px;}
+  .nat-d small{font-size:6px;}
+  .nat-rec-banner .nr-c{border-left:none;padding-left:0;}
+  body.natal .alu-hero::after{width:56px;height:76px;right:8px;}
+  body.natal .alu-hero::before{display:none;}
+}
 </style>
 </head>
 <body>
@@ -643,7 +695,7 @@ function mapAluno(r){
     nfUrl:r.nf_url||null,planoHtml:r.plano_html||null,planoProgresso:(function(p){if(!p)return[];if(Array.isArray(p))return p;try{var v=JSON.parse(p);return Array.isArray(v)?v:[];}catch(e){return[];}})(r.plano_progresso),
     avisoCancelamento:r.aviso_cancelamento||false,avisoCancelamentoData:r.aviso_cancelamento_data||null,comentarios:[],
     valorManual:r.valor_manual||false,
-    sexo:r.sexo||'',
+    sexo:r.sexo||'',fichaId:r.ficha_id||null,
     bloqueioSolicitado:!!r.bloqueio_solicitado,bloqueioPor:r.bloqueio_por||'',bloqueioEm:r.bloqueio_em||'',bloqueioMotivo:r.bloqueio_motivo||'',aulasBloqueadas:!!r.aulas_bloqueadas,
     contratoMeses:r.contrato_meses||0,contratoInicio:r.contrato_inicio||'',contratoFim:r.contrato_fim||'',
     cpf:r.cpf||'',asaasCustomerId:r.asaas_customer_id||null,asaasSubscriptionId:r.asaas_subscription_id||null,
@@ -713,7 +765,7 @@ async function salvarAlunaDB(al){
       plano_html:al.planoHtml||null,plano_progresso:JSON.stringify(al.planoProgresso||[]),
       valor_manual:al.valorManual||false,
       cpf:al.cpf||null,
-      sexo:al.sexo||null,
+      sexo:al.sexo||null,ficha_id:al.fichaId||null,
       bloqueio_solicitado:al.bloqueioSolicitado||false,bloqueio_por:al.bloqueioPor||null,bloqueio_em:al.bloqueioEm||null,bloqueio_motivo:al.bloqueioMotivo||null,aulas_bloqueadas:al.aulasBloqueadas||false,
       contrato_meses:al.contratoMeses||null,contrato_inicio:al.contratoInicio||null,contrato_fim:al.contratoFim||null,
       cobranca_cancelada_ref:al.cobrancaCanceladaRef||null,
@@ -2268,6 +2320,7 @@ function renderDashboard(c,a){
       +'<div class="sc"><div class="sl">Leads</div><div class="sv">'+LEADS.length+'</div></div>'
       +'<div class="sc '+(urgAlta.length?'warn':'ok')+'"><div class="sl">Notas urgentes</div><div class="sv">'+urgAlta.length+'</div></div>'
       +'</div>'
+      +renderFichasAvisoPlaceholder()
       +renderSolicitacoesBloqueio()
       +renderLembreteContratos()
       +(atrasadas.length?'<div class="card warn"><div class="ch"><i class="ti ti-alert-triangle"></i><h3>⚠️ Inadimplentes</h3></div>'
@@ -2340,7 +2393,7 @@ function renderDashboard(c,a){
       +'<div class="sc warn"><div class="sl">Inadimplentes</div><div class="sv">'+ALUNOS.filter(function(a){return a.fin==='Atrasado'&&isPagante(a);}).length+'</div></div>'
       +'<div class="sc"><div class="sl">Leads</div><div class="sv">'+LEADS.length+'</div></div>'
       +'</div>'
-      +(S.perfil==='comercial'?renderLembreteContratos():'')
+      +(S.perfil==='comercial'?renderFichasAvisoPlaceholder()+renderLembreteContratos():'')
       +(S.perfil!=='comercial'?renderAlertasPresenca():'');
   }
 }
@@ -3296,9 +3349,217 @@ function renderFunil(c,a){
     }).join('')+'</div></div>';
 }
 
+// ═══ FICHAS DE MATRÍCULA ONLINE (formulário público matricula.html) ═══
+var _fichas={fichas:[],convites:[]};
+var _fichaTurmasPadrao='Terça-feira às 7h da manhã\nTerça-feira às 20h\nSábado às 17h';
+function escF(x){return String(x==null?'':x).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+function credEquipe(){
+  var e=EQUIPE.find(function(x){return x.nome===S.userName&&(x.role==='gestao'||x.role==='comercial');})
+     ||EQUIPE.find(function(x){return x.role===S.perfil&&(x.role==='gestao'||x.role==='comercial');});
+  return e?{p_usuario:e.usuario,p_senha:e.senha}:null;
+}
+function baseUrlFicha(){
+  return /^https?:/.test(location.protocol)?location.origin:'https://amenina-plataforma.vercel.app';
+}
+function linkFicha(token){return baseUrlFicha()+'/matricula.html?t='+token;}
+async function carregarFichas(){
+  var cr=credEquipe();
+  if(!cr||!sb) return null;
+  var r=await sb.rpc('ficha_listar',cr);
+  if(r.error){console.warn('ficha_listar:',r.error.message);return {erro:r.error.message};}
+  _fichas=r.data||{fichas:[],convites:[]};
+  return _fichas;
+}
+function renderFichasBox(){
+  var box=document.getElementById('fichas-box'); if(!box) return;
+  var pend=_fichas.fichas.filter(function(f){return f.status==='pendente';});
+  var outras=_fichas.fichas.filter(function(f){return f.status!=='pendente';}).slice(0,10);
+  var tipoLbl=function(t){return t==='peg'?'Método PEG':'Individual';};
+  var fmtDt=function(d){try{return new Date(d).toLocaleString('pt-BR',{day:'2-digit',month:'2-digit',year:'numeric',hour:'2-digit',minute:'2-digit'});}catch(e){return '';}};
+  var h='<div class="card"><div class="ch"><i class="ti ti-inbox"></i><h3>Fichas recebidas ('+pend.length+' para aprovar)</h3></div>';
+  if(pend.length){
+    h+='<table class="tbl"><tr><th>Aluno</th><th>Tipo</th><th>Valor</th><th>Enviada em</th><th></th></tr>'
+      +pend.map(function(f){
+        var d=f.dados||{};
+        return '<tr><td class="nm">'+escF(d.nome)+'</td><td>'+tipoLbl(f.tipo)+'</td><td>R$ '+(d.valor_mensal||0)+' x '+(d.parcelas||'')+'</td><td>'+fmtDt(f.aceite_em)+'</td>'
+          +'<td style="display:flex;gap:4px;flex-wrap:wrap"><button class="btn btn-ghost btn-sm" data-fid="'+f.id+'" onclick="verFicha(this.dataset.fid)">📄 Ver ficha</button>'
+          +'<button class="btn btn-primary btn-sm" data-fid="'+f.id+'" onclick="abrirAprovarFicha(this.dataset.fid)">✅ Aprovar</button>'
+          +'<button class="btn btn-ghost btn-sm" data-fid="'+f.id+'" onclick="recusarFicha(this.dataset.fid)" style="color:var(--crose)">Recusar</button></td></tr>';
+      }).join('')+'</table>';
+  } else h+='<div style="padding:14px 4px;font-size:13px;color:var(--crose)">Nenhuma ficha aguardando aprovação.</div>';
+  if(_fichas.convites.length){
+    h+='<div style="font-size:12px;font-weight:700;color:var(--cr);margin:16px 0 6px">Links enviados, aguardando preenchimento ('+_fichas.convites.length+')</div>'
+      +'<table class="tbl">'+_fichas.convites.map(function(c){
+        var cf=c.config||{};
+        return '<tr><td class="nm">'+escF(cf.nome||'(sem nome)')+'</td><td>'+tipoLbl(c.tipo)+'</td><td>R$ '+(cf.valor_mensal||0)+' x '+(cf.parcelas||'')+'</td>'
+          +'<td style="display:flex;gap:4px"><button class="btn btn-ghost btn-sm" data-tk="'+c.token+'" onclick="copiarLinkFicha(this.dataset.tk)">🔗 Copiar link</button>'
+          +'<button class="btn btn-ghost btn-sm" data-tk="'+c.token+'" onclick="cancelarConvite(this.dataset.tk)" style="color:var(--crose)">Cancelar</button></td></tr>';
+      }).join('')+'</table>';
+  }
+  if(outras.length){
+    h+='<div style="font-size:12px;font-weight:700;color:var(--cr);margin:16px 0 6px">Últimas decididas</div><table class="tbl">'
+      +outras.map(function(f){var d=f.dados||{};
+        return '<tr><td class="nm">'+escF(d.nome)+'</td><td>'+tipoLbl(f.tipo)+'</td><td>'+(f.status==='aprovada'?'<span class="badge badge-ok">Aprovada</span>':'<span class="badge badge-gray">Recusada</span>')+'</td>'
+          +'<td><button class="btn btn-ghost btn-sm" data-fid="'+f.id+'" onclick="verFicha(this.dataset.fid)">📄 Ver ficha</button></td></tr>';}).join('')+'</table>';
+  }
+  box.innerHTML=h+'</div>';
+}
+async function atualizarFichasBox(){
+  var box=document.getElementById('fichas-box'); if(!box) return;
+  var r=await carregarFichas();
+  if(!r){box.innerHTML='';return;}
+  if(r.erro){box.innerHTML='<div class="card" style="font-size:12px;color:var(--crose)">Fichas online: rode o SQL <b>criar_sistema_fichas.sql</b> no Supabase para ativar. ('+escF(r.erro)+')</div>';return;}
+  renderFichasBox();
+}
+function renderFichasAvisoPlaceholder(){
+  setTimeout(async function(){
+    var el=document.getElementById('fichas-aviso'); if(!el) return;
+    var r=await carregarFichas();
+    if(!r||r.erro) return;
+    var n=r.fichas.filter(function(f){return f.status==='pendente';}).length;
+    if(!n) return;
+    el.innerHTML='<div class="card warn"><div class="ch"><i class="ti ti-file-plus"></i><h3>📝 '+n+' ficha'+(n===1?'':'s')+' de matrícula para aprovar</h3>'
+      +'<button class="btn btn-primary btn-sm" style="margin-left:auto" onclick="goPage(\'matriculas\')">Abrir</button></div></div>';
+  },60);
+  return '<div id="fichas-aviso"></div>';
+}
+// ── gerar link ──
+function abrirGerarLinkFicha(){
+  openModal('<div class="mhdr"><h2>🔗 Gerar link de matrícula</h2><button class="mcl" onclick="closeModal()"><i class="ti ti-x"></i></button></div>'
+    +'<div class="fgrid"><div class="fg"><label>Tipo</label><select id="fl-tipo" onchange="flTipo()"><option value="individual">Individual / aulas particulares</option><option value="peg">Método PEG (turma)</option></select></div>'
+    +'<div class="fg"><label>Nome do aluno (opcional)</label><input id="fl-nome" placeholder="Já vem preenchido na ficha"></div></div>'
+    +'<div class="fgrid"><div class="fg"><label>Valor mensal (R$)</label><input id="fl-valor" type="number" step="0.01" value="468"></div>'
+    +'<div class="fg"><label>Número de meses / parcelas</label><select id="fl-parc"><option>1</option><option>3</option><option>6</option><option selected>12</option></select></div></div>'
+    +'<div class="fgrid" id="fl-ind"><div class="fg"><label>Taxa de matrícula (R$)</label><input id="fl-taxa" type="number" step="0.01" value="100"></div>'
+    +'<div class="fg"><label>Carga horária semanal (texto do contrato)</label><input id="fl-horas" value="1 (uma) hora"></div></div>'
+    +'<div id="fl-peg" style="display:none"><div class="fg"><label>Início do programa</label><input id="fl-inicio" placeholder="Ex.: 6 de agosto de 2026"></div>'
+    +'<div class="fg"><label>Turmas disponíveis (uma por linha)</label><textarea id="fl-turmas" rows="4">'+escF(_fichaTurmasPadrao)+'</textarea></div></div>'
+    +'<div id="fl-res"></div>'
+    +'<div class="mftr"><button class="btn btn-ghost" onclick="closeModal()">Fechar</button><button class="btn btn-primary" id="fl-btn" onclick="gerarLinkFicha()">Gerar link</button></div>');
+}
+function flTipo(){
+  var peg=document.getElementById('fl-tipo').value==='peg';
+  document.getElementById('fl-ind').style.display=peg?'none':'';
+  document.getElementById('fl-peg').style.display=peg?'':'none';
+  document.getElementById('fl-valor').value=peg?120:468;
+  document.getElementById('fl-parc').value=peg?'6':'12';
+}
+async function gerarLinkFicha(){
+  var cr=credEquipe(); if(!cr){showToast('Só gestão e comercial geram links.');return;}
+  var tipo=document.getElementById('fl-tipo').value;
+  var valor=parseFloat(document.getElementById('fl-valor').value);
+  if(!(valor>0)){showToast('Informe o valor mensal.');return;}
+  var cfg={valor_mensal:valor,parcelas:parseInt(document.getElementById('fl-parc').value)||12};
+  var nm=document.getElementById('fl-nome').value.trim(); if(nm) cfg.nome=nm;
+  if(tipo==='peg'){
+    cfg.inicio_programa=document.getElementById('fl-inicio').value.trim();
+    cfg.turmas=document.getElementById('fl-turmas').value.split('\n').map(function(x){return x.trim();}).filter(Boolean);
+    if(!cfg.turmas.length){showToast('Coloque ao menos uma turma.');return;}
+  } else {
+    cfg.taxa_matricula=parseFloat(document.getElementById('fl-taxa').value)||0;
+    cfg.horas_semana=document.getElementById('fl-horas').value.trim()||'1 (uma) hora';
+  }
+  document.getElementById('fl-btn').disabled=true;
+  var r=await sb.rpc('convite_criar',Object.assign({},cr,{p_tipo:tipo,p_config:cfg}));
+  document.getElementById('fl-btn').disabled=false;
+  if(r.error){showToast('Erro: '+r.error.message);return;}
+  var link=linkFicha(r.data);
+  var msg='Oi'+(nm?', '+nm.split(' ')[0]:'')+'! Aqui está a sua ficha de matrícula e o contrato. Preencha com calma e assine no final: '+link;
+  document.getElementById('fl-res').innerHTML='<div style="margin-top:14px;padding:12px;background:rgba(121,20,40,.06);border-radius:10px">'
+    +'<div style="font-size:12px;font-weight:700;color:var(--cr);margin-bottom:6px">Link pronto (vale por 30 dias, uso único):</div>'
+    +'<input readonly id="fl-link" value="'+escF(link)+'" onclick="this.select()" style="width:100%;padding:8px;font-size:12px">'
+    +'<div style="display:flex;gap:6px;margin-top:8px"><button class="btn btn-primary btn-sm" onclick="copiarTexto(document.getElementById(\'fl-link\').value)">Copiar link</button>'
+    +'<a class="btn btn-ghost btn-sm" target="_blank" rel="noopener" href="https://wa.me/?text='+encodeURIComponent(msg)+'">Enviar por WhatsApp</a></div></div>';
+  atualizarFichasBox();
+}
+function copiarTexto(t){
+  try{navigator.clipboard.writeText(t).then(function(){showToast('Link copiado ✅');},function(){showToast('Copie manualmente: toque no campo.');});}
+  catch(e){showToast('Copie manualmente: toque no campo.');}
+}
+function copiarLinkFicha(tk){copiarTexto(linkFicha(tk));}
+async function cancelarConvite(tk){
+  if(!confirm('Cancelar este link? Quem tiver o link não vai mais conseguir preencher.')) return;
+  var r=await sb.rpc('convite_cancelar',Object.assign({},credEquipe(),{p_token:tk}));
+  if(r.error){showToast('Erro: '+r.error.message);return;}
+  showToast('Link cancelado.'); atualizarFichasBox();
+}
+// ── ver ficha ──
+async function verFicha(id){
+  var r=await sb.rpc('ficha_detalhe',Object.assign({},credEquipe(),{p_id:id}));
+  if(r.error||!r.data){showToast('Erro ao abrir a ficha.');return;}
+  var f=r.data,d=f.dados||{};
+  var L=function(k,v){return (v===undefined||v===''||v===null||(Array.isArray(v)&&!v.length))?'':'<tr><td style="color:var(--crose);font-size:11px;width:38%;vertical-align:top;padding:4px 8px 4px 0">'+k+'</td><td style="font-size:13px;padding:4px 0">'+escF(Array.isArray(v)?v.join(', '):v)+'</td></tr>';};
+  var dt=f.aceite_em?new Date(f.aceite_em).toLocaleString('pt-BR'):'';
+  openModal('<div class="mhdr"><h2>Ficha de '+escF(d.nome)+'</h2><button class="mcl" onclick="closeModal()"><i class="ti ti-x"></i></button></div>'
+    +'<div style="max-height:62vh;overflow-y:auto;padding-right:6px"><table style="width:100%">'
+    +L('Tipo',f.tipo==='peg'?'Método PEG':'Individual')+L('E-mail',d.email)+L('Sexo',d.sexo)+L('Nascimento',d.nascimento)+L('CPF',d.cpf)+L('RG',d.rg)+L('Passaporte',d.passaporte)
+    +L('Estado civil',d.estado_civil)+L('Endereço',d.endereco)+L('Cidade / país',d.cidade_pais)+L('Telefone',d.telefone)+L('Responsável legal',d.responsavel)
+    +L('Mensalidade','R$ '+(d.valor_mensal||0)+' x '+(d.parcelas||''))+(d.taxa_matricula?L('Taxa de matrícula','R$ '+d.taxa_matricula):'')
+    +L('Pagamento',d.forma_pagamento)+L('Vencimento','dia '+d.vencimento)+L('Turma',d.turma)+L('Dias de estudo',d.dias_estudo)+L('Tempo por dia',d.tempo_estudo)
+    +L('Como conheceu / cupom',d.como_conheceu_cupom)+L('Objetivo',d.objetivo)+L('Dificuldade',d.dificuldade)+L('Mais fácil',d.facil)+L('Experiência prévia',d.experiencia_previa)
+    +L('Streaming',d.streaming)+L('Tipo de filme',d.tipo_filme)+L('Filmes e séries',d.filmes)+L('Música',d.musica)+L('Apps',d.apps)
+    +'</table>'
+    +'<div style="margin-top:14px;padding:10px;background:rgba(22,101,52,.08);border-radius:10px;font-size:12px">✅ Contrato aceito em <b>'+dt+'</b>'+(f.aceite_ip?' · IP '+escF(f.aceite_ip):'')+'</div>'
+    +(f.assinatura?'<div style="margin-top:10px"><div style="font-size:11px;color:var(--crose);margin-bottom:4px">Assinatura</div><img src="'+escF(f.assinatura)+'" style="max-width:100%;border:1px solid rgba(121,20,40,.15);border-radius:8px;background:#fff"></div>':'')
+    +'<details style="margin-top:12px"><summary style="cursor:pointer;font-size:12px;font-weight:700;color:var(--cr)">Ver texto do contrato aceito</summary><div style="white-space:pre-wrap;font-size:12px;line-height:1.5;margin-top:8px">'+escF(f.contrato_texto)+'</div></details>'
+    +'</div>'
+    +'<div class="mftr"><button class="btn btn-ghost" onclick="closeModal()">Fechar</button>'
+    +(f.status==='pendente'?'<button class="btn btn-primary" onclick="abrirAprovarFicha(\''+f.id+'\')">✅ Aprovar matrícula</button>':'')+'</div>');
+}
+// ── aprovar ──
+function abrirAprovarFicha(id){
+  var f=_fichas.fichas.find(function(x){return x.id===id;}); if(!f) return;
+  var d=f.dados||{};
+  var tOpts=TEACHERS.filter(function(t){return t.ativo!==false;}).sort(function(a,b){return a.nome.localeCompare(b.nome,'pt');}).map(function(t){return '<option value="'+t.id+'">'+escF(t.nome)+'</option>';}).join('');
+  var senha=String(Math.floor(100000+Math.random()*900000));
+  openModal('<div class="mhdr"><h2>Aprovar matrícula</h2><button class="mcl" onclick="closeModal()"><i class="ti ti-x"></i></button></div>'
+    +'<div style="font-size:13px;margin-bottom:12px"><b>'+escF(d.nome)+'</b> · '+(f.tipo==='peg'?'Método PEG':'Individual')+' · R$ '+d.valor_mensal+' x '+d.parcelas+' · vence dia '+d.vencimento+(d.turma?'<br>Turma escolhida: '+escF(d.turma):'')+'</div>'
+    +'<div class="fgrid"><div class="fg"><label>Teacher</label><select id="ap-teacher"><option value="">Definir depois</option>'+tOpts+'</select></div>'
+    +'<div class="fg"><label>Nível</label><select id="ap-nivel"><option>A1</option><option>A2</option><option>B1</option><option>B2</option><option>C1</option></select></div></div>'
+    +'<div class="fg"><label>Senha de acesso do aluno (login: '+escF(d.email)+')</label><input id="ap-senha" value="'+senha+'"></div>'
+    +'<div style="font-size:11px;color:var(--crose);margin-top:8px">Ao aprovar, o aluno é criado como Ativo, com contrato de '+d.parcelas+' meses começando hoje. Os horários das aulas você define depois, na grade.</div>'
+    +'<div class="mftr"><button class="btn btn-ghost" onclick="closeModal()">Cancelar</button><button class="btn btn-primary" id="ap-btn" onclick="aprovarFicha(\''+id+'\')">Aprovar e ativar matrícula</button></div>');
+}
+async function aprovarFicha(id){
+  var f=_fichas.fichas.find(function(x){return x.id===id;}); if(!f) return;
+  var d=f.dados||{};
+  if(ALUNOS.find(function(a){return (a.email||'').toLowerCase()===String(d.email).toLowerCase();})){showToast('Já existe aluno com este e-mail.');return;}
+  var senha=document.getElementById('ap-senha').value.trim(); if(!senha){showToast('Defina uma senha.');return;}
+  document.getElementById('ap-btn').disabled=true;
+  var n=parseInt(d.parcelas)||12, valor=parseFloat(d.valor_mensal)||0;
+  var plano=n>=12?'Anual':n>=6?'Semestral':n>=3?'Trimestral':'Mensal';
+  var hoje=hojeISO();
+  var t=String(d.telefone||'').replace(/[^\d+]/g,''), ddi='', tel=t;
+  if(/^\+?55/.test(t)){ddi='+55';tel=t.replace(/^\+?55/,'');}
+  var cp=String(d.cidade_pais||'').split(/[\/,\-]/).map(function(x){return x.trim();}).filter(Boolean);
+  var newId=uuid();
+  var al={id:newId,nome:d.nome,email:d.email,ddi:ddi,tel:tel,senha:senha,sexo:d.sexo==='Homem'?'Homem':'Mulher',
+    cpf:d.cpf,endereco:d.endereco,cidade:cp[0]||'',pais:cp[1]||'',
+    nivel:document.getElementById('ap-nivel').value,teacherId:document.getElementById('ap-teacher').value,
+    tipo:f.tipo==='peg'?'peg':'individual',aulasSemana:1,plano:plano,valor:valor,valorCheio:valor,desconto:0,
+    venc:parseInt(d.vencimento)||10,fin:'Pendente',status:'Ativo',
+    contratoMeses:n,contratoInicio:hoje,contratoFim:contratoAddMeses(hoje,n),
+    faltas:0,freq:100,risco:'low',matricula:new Date().toLocaleDateString('pt-BR'),
+    nfEmitida:false,fichaUrl:null,fichaId:f.id,planoHtml:null,planoProgresso:[],comentarios:[]};
+  ALUNOS.push(al);
+  await salvarAlunaDB(al);
+  var r=await sb.rpc('ficha_definir_status',Object.assign({},credEquipe(),{p_id:f.id,p_status:'aprovada',p_aluno_id:newId}));
+  if(r.error) showToast('Aluno criado, mas não marquei a ficha como aprovada: '+r.error.message);
+  closeModal();
+  showToast('Matrícula de '+d.nome+' ativada ✅ Senha: '+senha);
+  renderMatriculas(document.getElementById('pc'),document.getElementById('tb-actions'));
+}
+async function recusarFicha(id){
+  if(!confirm('Recusar esta ficha? Ela sai da lista de pendentes.')) return;
+  var r=await sb.rpc('ficha_definir_status',Object.assign({},credEquipe(),{p_id:id,p_status:'recusada',p_aluno_id:null}));
+  if(r.error){showToast('Erro: '+r.error.message);return;}
+  showToast('Ficha recusada.'); atualizarFichasBox();
+}
+
 function renderMatriculas(c,a){
-  a.innerHTML='<button class="btn btn-primary btn-sm" onclick="openCadastrarAluna()"><i class="ti ti-plus"></i> Nova matrícula</button>';
-  c.innerHTML='<div class="card"><div class="ch"><i class="ti ti-file-plus"></i><h3>Matrículas</h3></div>'
+  a.innerHTML=(credEquipe()?'<button class="btn btn-ghost btn-sm" onclick="abrirGerarLinkFicha()"><i class="ti ti-link"></i> Gerar link de matrícula</button> ':'')
+    +'<button class="btn btn-primary btn-sm" onclick="openCadastrarAluna()"><i class="ti ti-plus"></i> Nova matrícula</button>';
+  c.innerHTML='<div id="fichas-box"></div><div class="card"><div class="ch"><i class="ti ti-file-plus"></i><h3>Matrículas</h3></div>'
     +(ALUNOS.length?'<table class="tbl"><tr><th>Aluna</th><th>Teacher</th><th>Plano</th><th>Valor</th><th>Vencimento</th><th>Data</th><th></th></tr>'
       +byName(ALUNOS).map(function(al){
         return '<tr><td class="nm" data-alid="'+al.id+'">'+al.nome+'</td><td>'+getTeacher(al.teacherId).nome+'</td><td>'+al.plano+'</td><td>R$'+al.valor+'</td><td>Dia '+al.venc+'</td><td>'+al.matricula+'</td>'
@@ -3306,6 +3567,7 @@ function renderMatriculas(c,a){
       }).join('')+'</table>'
       :'<div style="text-align:center;padding:40px;color:var(--crose)">Nenhuma matrícula ainda.</div>')
     +'</div>';
+  atualizarFichasBox();
 }
 </script>
 <script>
@@ -4541,6 +4803,32 @@ function goAluPage(id){
   (pages[id]||function(c){c.innerHTML='<div class="card" style="text-align:center;padding:40px;color:var(--crose)">Em breve!</div>';})(c);
 }
 
+var DIA_IDX={Sunday:0,Monday:1,Tuesday:2,Wednesday:3,Thursday:4,Friday:5,Saturday:6};
+var RECESSO_INI=new Date(2026,11,21), RECESSO_FIM=new Date(2027,0,3,23,59,59);
+// Data da próxima aula de um horário recorrente (dia da semana + hora), pulando o recesso de fim de ano.
+function proxAulaData(dia,hora){
+  var idx=DIA_IDX[dia]; if(idx===undefined) return null;
+  var hp=String(hora||'0:0').split(':'); var h=parseInt(hp[0],10)||0, m=parseInt(hp[1],10)||0;
+  var now=new Date(); var d=new Date(now.getFullYear(),now.getMonth(),now.getDate(),h,m);
+  d.setDate(d.getDate()+((idx-d.getDay()+7)%7));
+  if(d<now) d.setDate(d.getDate()+7);
+  var pulou=false;
+  if(d>=RECESSO_INI&&d<=RECESSO_FIM){ d=new Date(2027,0,4,h,m); d.setDate(d.getDate()+((idx-1+7)%7)); pulou=true; }
+  return {data:d,pulou:pulou};
+}
+function aulaDiaInfo(dia,hora){
+  // horários antigos podem ter sido salvos com data real (AAAA-MM-DD)
+  if(/^\d{4}-\d{2}-\d{2}$/.test(dia)) return {linha1:fmtDateBr(dia),linha2:''};
+  var nome=DIA_PT[dia]; if(!nome) return {linha1:String(dia||''),linha2:''};
+  var fem=(dia==='Saturday'||dia==='Sunday');
+  var r=proxAulaData(dia,hora);
+  var l2='';
+  if(r){
+    var dd=r.data.toLocaleDateString('pt-BR',{day:'2-digit',month:'2-digit'});
+    l2='Próxima aula: '+dd+(r.pulou?' (após o recesso)':'');
+  }
+  return {linha1:'Toda '+nome.toLowerCase()+(fem?'':'-feira'),linha2:l2};
+}
 function renderAluDash(c){
   var al=ALUNOS.find(function(a){return a.id===S.alunoId;});if(!al) return;
   var mv=motiv();
@@ -4549,24 +4837,29 @@ function renderAluDash(c){
   var horariosAluna=Object.keys(HORARIOS).filter(function(k){return slotTemAluno(HORARIOS[k],al.id);});
   var horariosHtml='';
   if(horariosAluna.length){
+    var ordemDia={Monday:1,Tuesday:2,Wednesday:3,Thursday:4,Friday:5,Saturday:6,Sunday:7};
+    horariosAluna.sort(function(a,b){var pa=a.split('_'),pb=b.split('_');return ((ordemDia[pa[1]]||9)-(ordemDia[pb[1]]||9))||String(pa[2]).localeCompare(String(pb[2]));});
     horariosHtml='<div class="card" style="margin-bottom:14px"><div class="ch"><i class="ti ti-calendar-time"></i><h3>Meus horários de aula</h3></div>'
       +'<div style="display:flex;flex-wrap:wrap;gap:8px">'
       +horariosAluna.map(function(k){
         var p=k.split('_');var dia=p[1];var hora=p[2];
-        return '<div style="background:linear-gradient(135deg,var(--cd),var(--cr));border-radius:10px;padding:12px 16px;color:var(--ccream)">'
+        var info=aulaDiaInfo(dia,hora);
+        return '<div style="background:linear-gradient(135deg,var(--cd),var(--cr));border-radius:10px;padding:12px 16px;color:var(--ccream);min-width:140px">'
           +'<div style="font-size:14px;font-weight:700">'+hora+'</div>'
-          +'<div style="font-size:11px;opacity:.8">'+fmtDateBr(dia)+'</div>'
+          +'<div style="font-size:12px;opacity:.9">'+info.linha1+'</div>'
+          +(info.linha2?'<div style="font-size:11px;opacity:.75;margin-top:2px">'+info.linha2+'</div>':'')
           +'</div>';
       }).join('')+'</div></div>';
   }
   c.innerHTML='<div class="alu-hero">'
-    +'<div class="alu-hero-welcome">✨ Bem-vinda de volta,</div>'
+    +'<div class="alu-hero-welcome">'+(natalOn()?'🎄 Feliz Natal! Bem-vinda de volta,':'✨ Bem-vinda de volta,')+'</div>'
     +'<div class="alu-hero-name">'+al.nome.split(' ')[0]+'!</div>'
     +'<div class="alu-hero-stats">'
     +'<div><div class="alu-hero-stat-v">'+al.nivel+'</div><div class="alu-hero-stat-l">Nível</div></div>'
     +'<div><div class="alu-hero-stat-v">'+al.freq+'%</div><div class="alu-hero-stat-l">Frequência</div></div>'
     +'<div><div class="alu-hero-stat-v">'+bdgFin(al)+'</div><div class="alu-hero-stat-l">Pagamento</div></div>'
     +'</div></div>'
+    +natalCalendarioHtml(al)
     +horariosHtml
     +'<div class="motiv-card"><span class="motiv-emoji">'+mv.emoji+'</span><div class="motiv-txt">"'+mv.txt+'"</div><div class="motiv-sub">'+mv.sub+'</div></div>'
     +'<div class="card"><div class="ch"><i class="ti ti-school"></i><h3>Minha teacher</h3></div>'
@@ -5088,7 +5381,7 @@ if(document.readyState==='loading'){
 }
 
 // ── Selo de versão (para conferir se o deploy atualizou) ──
-var BUILD_VERSAO='v19.out.V';
+var BUILD_VERSAO='v19.out.X-natal';
 (function(){
   var b=document.createElement('div');
   b.textContent=BUILD_VERSAO;
@@ -5902,6 +6195,111 @@ document.addEventListener('DOMContentLoaded',function(){
 var style=document.createElement('style');
 style.textContent='@keyframes fadeIn{from{opacity:0;transform:translateY(10px);}to{opacity:1;transform:translateY(0);}} @keyframes spin{to{transform:rotate(360deg)}}';
 document.head.appendChild(style);
+</script>
+<script>
+// ══════════════════════════════════════════════════════
+// TEMA DE NATAL 2026  (para desligar antes: mude NATAL_FIM para uma data passada)
+// ══════════════════════════════════════════════════════
+var NATAL_FIM=new Date(2027,0,10);
+function natalOn(){
+  try{var q=location.search;if(/[?&]natal=0/.test(q))return false;if(/[?&]natal=1/.test(q))return true;}catch(e){}
+  return new Date()<NATAL_FIM;
+}
+if(natalOn()) document.body.classList.add('natal');
+(function(){
+  var t=document.querySelector('.login-tagline'); if(t&&natalOn()) t.textContent='🎄 Feliz Natal 🎁';
+  var b=document.querySelector('.alu-brand'); if(b&&natalOn()) b.textContent='🎄 A Menina que Ensina Inglês ✨';
+})();
+
+// Calendário de dezembro + aviso do recesso (home do aluno). Some sozinho em 04/01/2027.
+function natalCalendarioHtml(al){
+  if(new Date()>=new Date(2027,0,4)) return '';
+  var dias=['DOM','SEG','TER','QUA','QUI','SEX','SÁB'];
+  // dias da semana em que a aluna tem aula
+  var semAula={};
+  Object.keys(HORARIOS).forEach(function(k){
+    if(!slotTemAluno(HORARIOS[k],al.id)) return;
+    var i=DIA_IDX[k.split('_')[1]]; if(i!==undefined) semAula[i]=true;
+  });
+  var perdidas=[];
+  for(var d=new Date(2026,11,21);d<=RECESSO_FIM;d.setDate(d.getDate()+1)){
+    if(semAula[d.getDay()]) perdidas.push(new Date(d));
+  }
+  function fmt(x){return ['dom','seg','ter','qua','qui','sex','sáb'][x.getDay()]+' '+('0'+x.getDate()).slice(-2)+'/'+('0'+(x.getMonth()+1)).slice(-2);}
+  var g=dias.map(function(n){return '<div class="nat-cal-dow">'+n+'</div>';}).join('');
+  var off=new Date(2026,11,1).getDay();
+  for(var i=0;i<off;i++) g+='<div class="nat-d vazio"></div>';
+  for(var n=1;n<=31;n++){
+    var dt=new Date(2026,11,n), dw=dt.getDay();
+    var cls='nat-d'+(dw===0?' dom':'')+(n>=21?' rec':'');
+    var lbl=n===21?'início':n===25?'natal':n===31?'réveillon':'';
+    g+='<div class="'+cls+'">'+n+(lbl?'<small>'+lbl+'</small>':'')+((n>=21&&semAula[dw])?'<span class="nat-aula" title="dia em que você teria aula"></span>':'')+'</div>';
+  }
+  [1,2].forEach(function(n){
+    var dt=new Date(2027,0,n);
+    g+='<div class="nat-d jan">'+n+'<small>jan</small>'+(semAula[dt.getDay()]?'<span class="nat-aula"></span>':'')+'</div>';
+  });
+  var aulasTxt='';
+  if(perdidas.length){
+    aulasTxt='<div style="margin-top:6px"><b>Suas aulas que caem no recesso ('+perdidas.length+'):</b> '+perdidas.map(fmt).join(', ')+'. <span style="opacity:.75">(os pontinhos dourados no calendário)</span></div>';
+  }
+  return '<div class="nat-cal"><div class="nat-cal-bola"></div>'
+    +'<div class="nat-cal-top"><h3>Dezembro</h3><span>2026</span></div>'
+    +'<div class="nat-cal-grid">'+g+'</div>'
+    +'<div class="nat-rec-banner"><div><div class="nr-a">Christmas Holiday · Recesso de fim de ano</div><div class="nr-b">21/12 <i>a</i> 03/01</div></div>'
+    +'<div class="nr-c"><b>14 dias sem aulas.</b> Tempo de descansar e celebrar com quem a gente ama. As aulas voltam dia 04 de janeiro ✦ 🎄</div></div>'
+    +'<div class="nat-aviso">🎁 <b>Quer repor ou adiantar suas aulas?</b> Avise sua teacher o quanto antes para combinarem os horários.'+aulasTxt+'</div>'
+    +'</div>';
+}
+
+// Carta de Natal (GIF) ao entrar + música de 30s (uma vez por abertura, sem repetir)
+var _natalAudio=null;
+function natalCarta(){
+  if(!natalOn()||document.getElementById('nat-carta')) return;
+  var d=document.createElement('div'); d.id='nat-carta';
+  d.innerHTML='<div class="nc-box"><img src="natal/carta.gif?'+Date.now()+'" alt="Merry Christmas" onerror="this.style.display=\'none\'">'
+    +'<div class="nc-txt">🎅🏼 Feliz Natal! ✨</div><button class="nc-btn" type="button">Abrir a plataforma 🎁</button></div>';
+  function fechar(){ if(d.parentNode) d.parentNode.removeChild(d); }
+  d.querySelector('.nc-btn').addEventListener('click',fechar);
+  d.addEventListener('click',function(e){ if(e.target===d) fechar(); });
+  document.body.appendChild(d);
+}
+function natalMusica(){
+  if(!natalOn()) return;
+  try{ if(sessionStorage.getItem('natalMusicaTocou')) return; }catch(e){}
+  try{
+    var a=new Audio('natal/christmas-30s.mp3'); a.loop=false; a.volume=.7; _natalAudio=a;
+    var btn=null;
+    function limpar(){ if(btn&&btn.parentNode) btn.parentNode.removeChild(btn); btn=null; }
+    a.addEventListener('ended',limpar);
+    var pr=a.play();
+    function marcar(){
+      try{sessionStorage.setItem('natalMusicaTocou','1');}catch(e){}
+      btn=document.createElement('button'); btn.id='nat-mute'; btn.type='button'; btn.textContent='🔊 Música';
+      btn.addEventListener('click',function(){ if(a.paused){a.play();btn.textContent='🔊 Música';}else{a.pause();btn.textContent='🔇 Música';} });
+      document.body.appendChild(btn);
+    }
+    if(pr&&pr.then) pr.then(marcar).catch(function(){ _natalAudio=null; }); else marcar();
+  }catch(e){}
+}
+function natalParar(){
+  try{ if(_natalAudio){_natalAudio.pause();_natalAudio=null;} }catch(e){}
+  var m=document.getElementById('nat-mute'); if(m&&m.parentNode) m.parentNode.removeChild(m);
+  var c=document.getElementById('nat-carta'); if(c&&c.parentNode) c.parentNode.removeChild(c);
+}
+(function(){
+  var _la=doLoginAluno;
+  doLoginAluno=function(){
+    var antes=!document.getElementById('screen-aluno').classList.contains('hidden');
+    _la.apply(this,arguments);
+    var depois=!document.getElementById('screen-aluno').classList.contains('hidden');
+    if(depois&&!antes){ natalMusica(); natalCarta(); }
+  };
+  var _ea=entrarApp;
+  entrarApp=function(){ _ea.apply(this,arguments); natalCarta(); };
+  var _lo=doLogout;
+  doLogout=function(){ natalParar(); _lo.apply(this,arguments); };
+})();
 </script>
 </body>
 </html>
