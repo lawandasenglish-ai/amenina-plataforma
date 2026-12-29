@@ -321,57 +321,91 @@ html,body{height:100%;font-family:var(--font-sans);background:var(--cbg);color:v
   .jogo-tit{font-size:13px;}
 }
 
-/* ══ TEMA DE NATAL (tudo escopado em body.natal; desliga sozinho em 10/01/2027) ══ */
-body.natal #screen-login{background:linear-gradient(rgba(30,6,12,.45),rgba(30,6,12,.72)),url(natal/arvore.jpg) center/cover no-repeat,#461017;}
-body.natal #screen-login::before,body.natal #screen-login::after{display:none;}
-body.natal .login-box{margin-top:48px;padding-top:64px;background:rgba(253,251,246,.95);box-shadow:0 32px 80px rgba(0,0,0,.45),0 0 0 1px rgba(212,175,55,.45);}
-body.natal .login-box::before{content:'';position:absolute;top:-56px;left:50%;width:112px;height:120px;transform:translateX(-50%);background:url(natal/laco.webp) center/contain no-repeat;pointer-events:none;filter:drop-shadow(0 6px 8px rgba(0,0,0,.35));}
-body.natal .login-tagline{color:var(--cr);font-weight:700;}
-body.natal .sb-top{position:relative;}
-body.natal .sb-top::after{content:'';position:absolute;top:6px;right:8px;width:34px;height:36px;background:url(natal/laco.webp) center/contain no-repeat;pointer-events:none;}
-body.natal #page-title::before{content:'🎄 ';}
-body.natal .alu-topbar{border-bottom:2px solid #d4af37;}
-body.natal .alu-tab.active{border-color:#d4af37;box-shadow:0 0 0 2px rgba(212,175,55,.35);}
-body.natal .alu-hero{position:relative;overflow:hidden;border:1px solid rgba(212,175,55,.55);}
-body.natal .alu-hero::after{content:'';position:absolute;top:-6px;right:14px;width:74px;height:98px;background:url(natal/sino.webp) center/contain no-repeat;opacity:.95;pointer-events:none;}
-body.natal .alu-hero::before{content:'';position:absolute;top:-4px;right:96px;width:46px;height:60px;background:url(natal/bola.webp) center/contain no-repeat;opacity:.9;pointer-events:none;}
-#nat-carta{position:fixed;inset:0;z-index:6000;background:rgba(30,6,12,.78);display:flex;align-items:center;justify-content:center;padding:16px;animation:natFade .4s ease;}
-@keyframes natFade{from{opacity:0}to{opacity:1}}
-#nat-carta .nc-box{background:#f4f0ec;border-radius:18px;max-width:420px;width:100%;text-align:center;padding:14px 14px 20px;box-shadow:0 30px 80px rgba(0,0,0,.5);border:2px solid #d4af37;max-height:94vh;overflow:auto;}
-#nat-carta img{width:100%;max-width:360px;height:auto;display:block;margin:0 auto;border-radius:10px;}
-#nat-carta .nc-txt{font-family:var(--font-serif);font-size:17px;color:var(--cr);margin:6px 0 12px;}
-#nat-carta .nc-btn{background:var(--cr);color:var(--ccream);border:none;border-radius:99px;padding:11px 26px;font-size:14px;font-weight:700;cursor:pointer;font-family:var(--font-sans);}
-#nat-mute{position:fixed;right:12px;bottom:12px;z-index:5900;background:var(--cr);color:#fff;border:2px solid #d4af37;border-radius:99px;padding:6px 11px;font-size:12px;opacity:.9;font-weight:700;cursor:pointer;font-family:var(--font-sans);box-shadow:0 6px 18px rgba(0,0,0,.3);}
-/* calendário de dezembro (aluno) */
-.nat-cal{background:var(--ccard);border:1px solid rgba(212,175,55,.6);border-radius:16px;padding:18px;margin-bottom:14px;position:relative;overflow:hidden;}
-.nat-cal-top{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;border-bottom:1px solid rgba(121,20,40,.25);padding-bottom:10px;margin-bottom:12px;padding-right:70px;}
-.nat-cal-top h3{font-family:var(--font-serif);font-size:30px;color:var(--cr);font-weight:400;line-height:1;}
-.nat-cal-top span{font-family:var(--font-serif);font-style:italic;font-size:20px;color:var(--crose);}
-.nat-cal-bola{position:absolute;top:-4px;right:12px;width:44px;height:56px;background:url(natal/bola2.webp) center/contain no-repeat;}
-.nat-cal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;}
-.nat-cal-dow{font-size:9px;letter-spacing:.14em;color:var(--crose);text-align:center;font-weight:700;padding:2px 0 4px;}
-.nat-d{position:relative;background:#fff;border:1px solid rgba(121,20,40,.12);border-radius:8px;min-height:44px;padding:5px 6px;font-family:var(--font-serif);font-size:16px;color:var(--cd);}
-.nat-d.dom{color:var(--crose);}
-.nat-d.rec{background:var(--cr);color:#fff;border-color:var(--cr);}
-.nat-d.jan{background:#f7c6d3;color:var(--cr);border-color:#f7c6d3;}
-.nat-d small{display:block;font-family:var(--font-sans);font-size:7px;letter-spacing:.12em;text-transform:uppercase;opacity:.85;margin-top:1px;}
-.nat-d.rec::after{content:'✦';position:absolute;top:3px;right:5px;font-size:8px;opacity:.8;}
-.nat-d .nat-aula{position:absolute;bottom:4px;right:5px;width:7px;height:7px;border-radius:50%;background:#f0c24b;box-shadow:0 0 0 1.5px rgba(0,0,0,.15);}
-.nat-d.vazio{background:transparent;border-color:transparent;}
-.nat-rec-banner{margin-top:12px;background:var(--cr);color:#fff;border-radius:14px;padding:14px 16px;display:flex;gap:16px;align-items:center;flex-wrap:wrap;}
-.nat-rec-banner .nr-a{font-size:9px;letter-spacing:.16em;text-transform:uppercase;opacity:.8;}
-.nat-rec-banner .nr-b{font-family:var(--font-serif);font-size:26px;line-height:1.1;}
-.nat-rec-banner .nr-c{font-size:13px;line-height:1.45;flex:1;min-width:180px;border-left:1px solid rgba(255,255,255,.3);padding-left:16px;}
-.nat-aviso{margin-top:10px;background:#fff7e0;border:1px solid #e6c866;border-radius:12px;padding:12px 14px;font-size:13px;line-height:1.5;color:var(--cd);}
-@media(max-width:600px){
-  .nat-cal{padding:12px;}
-  .nat-cal-top h3{font-size:24px;}
-  .nat-d{min-height:38px;font-size:14px;padding:4px;}
-  .nat-d small{font-size:6px;}
-  .nat-rec-banner .nr-c{border-left:none;padding-left:0;}
-  body.natal .alu-hero::after{width:56px;height:76px;right:8px;}
-  body.natal .alu-hero::before{display:none;}
+
+/* ══ NOVO VISUAL 2027 · cetim + vidro fosco (etapa 1: login e área da aluna) ══ */
+#screen-login{background:linear-gradient(180deg,rgba(40,4,12,.18),rgba(40,4,12,.55)),url(img/cetim.jpg) center/cover no-repeat,#2a060e;}
+#screen-login::before,#screen-login::after{display:none;}
+.login-box{background:rgba(253,251,246,.88);backdrop-filter:blur(22px) saturate(140%);-webkit-backdrop-filter:blur(22px) saturate(140%);border:1.5px solid rgba(255,255,255,.75);border-radius:36px;box-shadow:0 40px 90px rgba(10,0,3,.55),inset 0 1px 0 rgba(255,255,255,.9);}
+.login-tabs{border-radius:99px;padding:4px;background:#fff;border:1px solid rgba(121,20,40,.08);gap:2px;}
+.ltab{border-radius:99px;padding:11px;}
+.ltab.sel{box-shadow:0 6px 14px rgba(121,20,40,.3);}
+.login-box .btn,.login-box .btn-primary{border-radius:99px;}
+.login-box input{border-radius:14px;}
+.lp{border-radius:16px;}
+
+#screen-aluno{background:linear-gradient(180deg,rgba(40,4,12,.12),rgba(40,4,12,.4)),url(img/cetim.jpg) center/cover fixed no-repeat,#2a060e;}
+#screen-aluno .alu-topbar{background:transparent;padding:16px 26px 8px;}
+#screen-aluno .alu-brand{font-family:var(--font-serif);color:var(--ccream);font-size:0;line-height:0;}
+#screen-aluno .alu-brand::before{content:'';display:block;width:132px;height:42px;background:url(img/logo-creme.png) left center/contain no-repeat;}
+#screen-aluno .alu-name{color:var(--ccream);}
+#screen-aluno .alu-av{background:linear-gradient(150deg,var(--crose),var(--cr));color:#fff;border:1.5px solid rgba(255,255,255,.5);}
+#screen-aluno .sb-out{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);color:var(--ccream);border-radius:99px;width:auto;padding:7px 10px;}
+#screen-aluno .alu-tabs{background:#fff;border:1px solid rgba(121,20,40,.08);border-radius:99px;padding:5px;margin:6px auto 12px;width:max-content;max-width:calc(100% - 32px);gap:2px;box-shadow:0 10px 30px rgba(10,0,3,.25);}
+#screen-aluno .alu-tab{border:none;border-radius:99px;padding:9px 18px;font-size:13px;color:#8a6a72;}
+#screen-aluno .alu-tab.active{background:var(--cr);color:#fff;box-shadow:0 6px 14px rgba(121,20,40,.3);}
+#screen-aluno .alu-pc{background:rgba(253,251,246,.86);backdrop-filter:blur(22px) saturate(140%);-webkit-backdrop-filter:blur(22px) saturate(140%);border:1.5px solid rgba(255,255,255,.75);border-radius:36px;margin:0 16px 16px;padding:24px 26px;box-shadow:0 40px 90px rgba(10,0,3,.5),inset 0 1px 0 rgba(255,255,255,.9);}
+#screen-aluno .alu-hero{position:relative;overflow:hidden;border-radius:26px;padding:26px;background:linear-gradient(120deg,rgba(40,4,12,.78),rgba(40,4,12,.25)),url(img/marmore.jpg) center/cover;box-shadow:0 14px 30px rgba(70,16,23,.25);}
+#screen-aluno .alu-hero-name{font-size:34px;line-height:1.05;}
+#screen-aluno .alu-hero-welcome{opacity:.9;}
+#screen-aluno .alu-hero-stats>div{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);border-radius:18px;padding:10px 16px;backdrop-filter:blur(6px);}
+#screen-aluno .card,#screen-aluno .sc,#screen-aluno .motiv-card{border-radius:24px;border:1px solid rgba(121,20,40,.06);background:#fff;box-shadow:0 6px 18px rgba(70,16,23,.06);}
+#screen-aluno .motiv-card{background:linear-gradient(135deg,rgba(247,198,211,.45),rgba(247,198,211,.2));}
+#screen-aluno .sv{font-family:var(--font-serif);font-weight:400;}
+#screen-aluno .btn{border-radius:99px;}
+#screen-aluno .btn-primary{box-shadow:0 8px 18px rgba(121,20,40,.28);}
+#screen-aluno .alu-hero-stats *{color:#fff!important;}
+#screen-aluno .jogo-card{border-radius:26px;border:1px solid rgba(255,255,255,.22);color:#fff;background:linear-gradient(180deg,rgba(40,4,12,.15),rgba(40,4,12,.65)),url(img/marmore.jpg) center/cover;}
+#screen-aluno .jogo-card:nth-child(3n+2){background:linear-gradient(180deg,rgba(40,4,12,.15),rgba(40,4,12,.65)),url(img/croco.jpg) center/cover;}
+#screen-aluno .jogo-card:nth-child(3n+3){background:linear-gradient(180deg,rgba(40,4,12,.05),rgba(40,4,12,.55)),url(img/cetim.jpg) center/cover;}
+#screen-aluno .jogo-tit{color:#fff;font-family:var(--font-serif);font-weight:400;font-size:18px;}
+#screen-aluno .jogo-nv{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);color:#fff;}
+#screen-aluno .jogo-ico{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);backdrop-filter:blur(6px);}
+#screen-aluno .jogo-btn{background:var(--cp);color:var(--cd);font-weight:700;}
+@media(max-width:700px){
+  #screen-aluno .alu-topbar{padding:14px 18px 4px;}
+  #screen-aluno .alu-name{display:none;}
+  #screen-aluno .alu-tabs{position:fixed;left:16px;right:16px;bottom:max(16px,env(safe-area-inset-bottom));margin:0;width:auto;max-width:none;z-index:50;background:rgba(70,16,23,.93);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:none;justify-content:space-around;overflow-x:auto;box-shadow:0 16px 30px rgba(40,4,12,.45);}
+  #screen-aluno .alu-tab{color:rgba(253,251,246,.65);padding:10px 11px;font-size:11.5px;flex:1 0 auto;text-align:center;}
+  #screen-aluno .alu-tab.active{background:var(--cp);color:var(--cd);box-shadow:none;}
+  #screen-aluno .alu-pc{margin:0 10px 92px;padding:16px 14px;border-radius:30px;}
+  #screen-aluno .alu-hero-name{font-size:28px;}
 }
+
+/* ══ NOVO VISUAL 2027 · etapa 2: equipe e diretoria ══ */
+#screen-app{background:linear-gradient(180deg,rgba(40,4,12,.12),rgba(40,4,12,.42)),url(img/cetim.jpg) center/cover no-repeat,#2a060e;padding:14px;gap:14px;}
+#screen-app .sb{height:100%;border-radius:32px;background:rgba(40,6,14,.74);backdrop-filter:blur(22px) saturate(140%);-webkit-backdrop-filter:blur(22px) saturate(140%);border:1.5px solid rgba(255,255,255,.14);box-shadow:0 30px 70px rgba(10,0,3,.45);}
+#screen-app .sb-logo{filter:brightness(0) invert(.97);}
+#screen-app .sb-top{border-bottom:1px solid rgba(255,255,255,.1);padding:20px 16px 14px;}
+#screen-app .sb-av{background:linear-gradient(150deg,var(--crose),var(--cr));color:#fff;border:1.5px solid rgba(255,255,255,.4);}
+#screen-app .sb-nav{padding:10px 10px;}
+#screen-app .sb-sec{color:rgba(247,198,211,.5);padding:14px 12px 4px;}
+#screen-app .ni{border-radius:99px;padding:9px 14px;margin-bottom:2px;}
+#screen-app .ni:hover{background:rgba(255,255,255,.08);}
+#screen-app .ni.active{background:var(--cp);color:var(--cd);font-weight:700;box-shadow:0 6px 16px rgba(0,0,0,.25);}
+#screen-app .ni.active .nb{background:var(--cr);color:#fff;}
+#screen-app .sb-foot{border-top:1px solid rgba(255,255,255,.1);}
+#screen-app .sb-switch-btn,#screen-app .sb-out{border-radius:99px;}
+#screen-app .mw{background:rgba(253,251,246,.86);backdrop-filter:blur(22px) saturate(140%);-webkit-backdrop-filter:blur(22px) saturate(140%);border:1.5px solid rgba(255,255,255,.75);border-radius:36px;box-shadow:0 40px 90px rgba(10,0,3,.5),inset 0 1px 0 rgba(255,255,255,.9);overflow:hidden;}
+#screen-app .topbar{background:transparent;border-bottom:1px solid rgba(121,20,40,.08);padding:0 28px;height:68px;}
+#screen-app .tb-l h1{font-size:26px;}
+#screen-app .pc{background:transparent;padding:22px 28px;}
+#screen-app .card,#screen-app .sc{border-radius:24px;border:1px solid rgba(121,20,40,.06);background:#fff;box-shadow:0 6px 18px rgba(70,16,23,.06);}
+#screen-app .sc .sv{font-family:var(--font-serif);font-weight:400;font-size:32px;}
+#screen-app .btn{border-radius:99px;}
+#screen-app .btn-primary{box-shadow:0 8px 18px rgba(121,20,40,.28);}
+#screen-app .tbl tr:hover td{background:rgba(247,198,211,.18);}
+#screen-app .kb-col{border-radius:20px;}
+#screen-app .kb-card{border-radius:14px;}
+@media(max-width:860px){
+  #screen-app{padding:8px;gap:0;}
+  #screen-app .mw{border-radius:26px;}
+  #screen-app .sb{border-radius:0 28px 28px 0;}
+  #screen-app .topbar{padding:0 12px;height:56px;}
+  #screen-app .tb-l h1#page-title{font-size:18px;}
+  #screen-app .pc{padding:12px 10px;}
+}
+
+@media(max-width:860px){#screen-app .sg.g4,#screen-app .sg.g3,#screen-app .sg.g2{grid-template-columns:1fr 1fr!important;gap:8px;}#screen-app .sc .sv{font-size:26px;}}
 </style>
 </head>
 <body>
@@ -385,7 +419,7 @@ body.natal .alu-hero::before{content:'';position:absolute;top:-4px;right:96px;wi
     </div>
     <div class="login-divider"><span>Acesso</span></div>
     <div class="login-tabs">
-      <button class="ltab sel" id="tab-aluno" onclick="switchTab('aluno')">Aluna</button>
+      <button class="ltab sel" id="tab-aluno" onclick="switchTab('aluno')">Alunos</button>
       <button class="ltab" id="tab-equipe" onclick="switchTab('equipe')">Equipe</button>
     </div>
     <!-- ABA EQUIPE -->
@@ -695,7 +729,7 @@ function mapAluno(r){
     nfUrl:r.nf_url||null,planoHtml:r.plano_html||null,planoProgresso:(function(p){if(!p)return[];if(Array.isArray(p))return p;try{var v=JSON.parse(p);return Array.isArray(v)?v:[];}catch(e){return[];}})(r.plano_progresso),
     avisoCancelamento:r.aviso_cancelamento||false,avisoCancelamentoData:r.aviso_cancelamento_data||null,comentarios:[],
     valorManual:r.valor_manual||false,
-    sexo:r.sexo||'',fichaId:r.ficha_id||null,
+    sexo:r.sexo||'',fichaId:r.ficha_id||null,habil:(function(h){if(!h)return null;if(typeof h==='object')return h;try{return JSON.parse(h);}catch(e){return null;}})(r.habilidades),
     bloqueioSolicitado:!!r.bloqueio_solicitado,bloqueioPor:r.bloqueio_por||'',bloqueioEm:r.bloqueio_em||'',bloqueioMotivo:r.bloqueio_motivo||'',aulasBloqueadas:!!r.aulas_bloqueadas,
     contratoMeses:r.contrato_meses||0,contratoInicio:r.contrato_inicio||'',contratoFim:r.contrato_fim||'',
     cpf:r.cpf||'',asaasCustomerId:r.asaas_customer_id||null,asaasSubscriptionId:r.asaas_subscription_id||null,
@@ -765,7 +799,7 @@ async function salvarAlunaDB(al){
       plano_html:al.planoHtml||null,plano_progresso:JSON.stringify(al.planoProgresso||[]),
       valor_manual:al.valorManual||false,
       cpf:al.cpf||null,
-      sexo:al.sexo||null,ficha_id:al.fichaId||null,
+      sexo:al.sexo||null,ficha_id:al.fichaId||null,habilidades:al.habil?JSON.stringify(al.habil):null,
       bloqueio_solicitado:al.bloqueioSolicitado||false,bloqueio_por:al.bloqueioPor||null,bloqueio_em:al.bloqueioEm||null,bloqueio_motivo:al.bloqueioMotivo||null,aulas_bloqueadas:al.aulasBloqueadas||false,
       contrato_meses:al.contratoMeses||null,contrato_inicio:al.contratoInicio||null,contrato_fim:al.contratoFim||null,
       cobranca_cancelada_ref:al.cobrancaCanceladaRef||null,
@@ -1238,7 +1272,7 @@ var TITLES={dashboard:'Dashboard',usuarios:'Gestão de Usuários',horarios:'Grad
   meufin:'Meu Financeiro',vencimentos:'Vencimentos',inadimplencia:'Inadimplência',negativacao:'Negativação',nf:'Notas Fiscais',planos:'Planos de Estudo',notas:'Minhas Notas',tarefas:'Tarefas',relatorios:'Relatórios & Analytics',livros:'Biblioteca de Livros',jogos:'Jogos',pausadas:'Pausadas & Canceladas'};
 
 function buildNav(){
-  document.body.classList.toggle('pf-gestao',S.perfil==='gestao');
+  document.body.classList.toggle('pf-gestao',S.perfil==='gestao');document.body.classList.toggle('pf-aluno',S.perfil==='teacher'||S.perfil==='aluno');
   var items=NAVS[S.perfil]||[];
   var html='';
   items.forEach(function(item){
@@ -1286,7 +1320,7 @@ function goPage(id){
     relatorios:renderRelatorios,
     livros:renderLivros,jogos:renderJogos,pausadas:renderPausadasCanceladas,
     suporte:renderSuporte,cobranca:renderCobranca,experiencia:renderExperiencia,
-    emitir:renderEmitirRelatorio,'relatorios-rec':renderRelatoriosRecebidos,
+    emitir:renderEmitirRelatorio,'relatorios-rec':renderRelatoriosRecebidos,regpag:function(c,a){renderRegPag(c,a);},
   };
   (pages[id]||renderEmpty)(c,a);
 }
@@ -3563,7 +3597,7 @@ function renderMatriculas(c,a){
     +(ALUNOS.length?'<table class="tbl"><tr><th>Aluna</th><th>Teacher</th><th>Plano</th><th>Valor</th><th>Vencimento</th><th>Data</th><th></th></tr>'
       +byName(ALUNOS).map(function(al){
         return '<tr><td class="nm" data-alid="'+al.id+'">'+al.nome+'</td><td>'+getTeacher(al.teacherId).nome+'</td><td>'+al.plano+'</td><td>R$'+al.valor+'</td><td>Dia '+al.venc+'</td><td>'+al.matricula+'</td>'
-          +'<td><button class="btn btn-ghost btn-sm" data-alid="'+al.id+'" onclick="openEditAluna(this.dataset.alid)"><i class="ti ti-pencil"></i></button></td></tr>';
+          +'<td style="white-space:nowrap">'+(S.perfil!=='comercial'?'<button class="btn btn-ghost btn-sm" title="Avaliar habilidades" onclick="openAvaliarHab(\''+al.id+'\')"><i class="ti ti-chart-radar"></i></button><button class="btn btn-ghost btn-sm" title="Gerar relatório" onclick="gerarRelatorioAluno(\''+al.id+'\')"><i class="ti ti-file-report"></i></button>':'')+'<button class="btn btn-ghost btn-sm" title="Editar" data-alid="'+al.id+'" onclick="openEditAluna(this.dataset.alid)"><i class="ti ti-pencil"></i></button></td></tr>';
       }).join('')+'</table>'
       :'<div style="text-align:center;padding:40px;color:var(--crose)">Nenhuma matrícula ainda.</div>')
     +'</div>';
@@ -3780,27 +3814,27 @@ async function salvarAula(){
 var _alunosListaCache=[];
 var _alunosFiltroStatus='';
 function renderAlunos(c,a){
-  if(S.perfil==='gestao'||S.perfil==='financeiro'||S.perfil==='pedagogico') a.innerHTML='<button class="btn btn-primary btn-sm" onclick="openCadastrarAluna()"><i class="ti ti-plus"></i> Nova aluna</button>';
+  if(S.perfil==='gestao'||S.perfil==='financeiro'||S.perfil==='pedagogico') a.innerHTML='<button class="btn btn-primary btn-sm" onclick="openCadastrarAluna()"><i class="ti ti-plus"></i> Novo aluno</button>';
   var lista=alunosAtivos();
   _alunosListaCache=lista;
   _alunosFiltroStatus='';
   var qtdRisco=lista.filter(function(a){return a.risco!=='low';}).length;
   var qtdInad=lista.filter(function(a){return a.fin==='Atrasado';}).length;
   c.innerHTML='<div class="sg g4">'
-    +'<div class="sc sc-filtro" data-filtro="Ativo" onclick="aplicarFiltroStatusAluno(\'Ativo\')"><div class="sl">Ativas</div><div class="sv">'+lista.length+'</div></div>'
+    +'<div class="sc sc-filtro" data-filtro="Ativo" onclick="aplicarFiltroStatusAluno(\'Ativo\')"><div class="sl">Ativos</div><div class="sv">'+lista.length+'</div></div>'
     +'<div class="sc warn sc-filtro" data-filtro="risco" onclick="aplicarFiltroStatusAluno(\'risco\')"><div class="sl">Em risco</div><div class="sv">'+qtdRisco+'</div></div>'
     +'<div class="sc"><div class="sl">Freq. média</div><div class="sv">'+(lista.length?Math.round(lista.reduce(function(s,a){return s+a.freq;},0)/lista.length):0)+'%</div></div>'
     +'<div class="sc warn sc-filtro" data-filtro="Atrasado" onclick="aplicarFiltroStatusAluno(\'Atrasado\')"><div class="sl">Inadimplentes</div><div class="sv">'+qtdInad+'</div></div>'
     +'</div>'
-    +'<div class="card"><div class="ch"><i class="ti ti-users"></i><h3>Lista de alunas</h3></div>'
+    +'<div class="card"><div class="ch"><i class="ti ti-users"></i><h3>Lista de alunos</h3></div>'
     +'<div style="display:flex;gap:8px;margin-bottom:14px;flex-wrap:wrap">'
     +'<div style="position:relative;flex:1;min-width:200px">'
     +'<i class="ti ti-search" style="position:absolute;left:12px;top:50%;transform:translateY(-50%);color:var(--crose);font-size:15px"></i>'
-    +'<input type="text" id="busca-aluno" oninput="filtrarAlunos()" placeholder="Buscar aluna pelo nome..." style="width:100%;padding:9px 12px 9px 36px;border:1.5px solid rgba(121,20,40,.15);border-radius:9px;font-size:13px;font-family:var(--font-sans);box-sizing:border-box">'
+    +'<input type="text" id="busca-aluno" oninput="filtrarAlunos()" placeholder="Buscar aluno pelo nome..." style="width:100%;padding:9px 12px 9px 36px;border:1.5px solid rgba(121,20,40,.15);border-radius:9px;font-size:13px;font-family:var(--font-sans);box-sizing:border-box">'
     +'</div>'
     +'<select id="filtro-status-aluno" onchange="aplicarFiltroStatusAluno(this.value)" style="padding:9px 12px;border:1.5px solid rgba(121,20,40,.15);border-radius:9px;font-size:13px;font-family:var(--font-sans);background:var(--ccard);color:var(--cd)">'
     +'<option value="">Todas</option>'
-    +'<option value="Ativo">Só ativas</option>'
+    +'<option value="Ativo">Só ativos</option>'
     +'<option value="Atenção">Atenção</option>'
     +'<option value="Desaparecido">Desaparecido</option>'
     +'<option value="risco">Em risco</option>'
@@ -4852,14 +4886,13 @@ function renderAluDash(c){
       }).join('')+'</div></div>';
   }
   c.innerHTML='<div class="alu-hero">'
-    +'<div class="alu-hero-welcome">'+(natalOn()?'🎄 Feliz Natal! Bem-vinda de volta,':'✨ Bem-vinda de volta,')+'</div>'
+    +'<div class="alu-hero-welcome">'+(ehHomem(al)?'✨ Bem-vindo de volta,':'✨ Bem-vinda de volta,')+'</div>'
     +'<div class="alu-hero-name">'+al.nome.split(' ')[0]+'!</div>'
     +'<div class="alu-hero-stats">'
     +'<div><div class="alu-hero-stat-v">'+al.nivel+'</div><div class="alu-hero-stat-l">Nível</div></div>'
     +'<div><div class="alu-hero-stat-v">'+al.freq+'%</div><div class="alu-hero-stat-l">Frequência</div></div>'
     +'<div><div class="alu-hero-stat-v">'+bdgFin(al)+'</div><div class="alu-hero-stat-l">Pagamento</div></div>'
     +'</div></div>'
-    +natalCalendarioHtml(al)
     +horariosHtml
     +'<div class="motiv-card"><span class="motiv-emoji">'+mv.emoji+'</span><div class="motiv-txt">"'+mv.txt+'"</div><div class="motiv-sub">'+mv.sub+'</div></div>'
     +'<div class="card"><div class="ch"><i class="ti ti-school"></i><h3>Minha teacher</h3></div>'
@@ -5381,7 +5414,7 @@ if(document.readyState==='loading'){
 }
 
 // ── Selo de versão (para conferir se o deploy atualizou) ──
-var BUILD_VERSAO='v19.out.X-natal';
+var BUILD_VERSAO='v19.dez.Z-visual2';
 (function(){
   var b=document.createElement('div');
   b.textContent=BUILD_VERSAO;
@@ -5393,15 +5426,15 @@ var BUILD_VERSAO='v19.out.X-natal';
 // ── Estilos (nomes clicáveis + módulos) ──
 (function(){
   var st=document.createElement('style');
-  st.textContent='.pf-gestao td.nm[data-alid]{cursor:pointer}'
-    +'.pf-gestao td.nm[data-alid]:hover{text-decoration:underline;color:var(--cr)}'
+  st.textContent='body:not(.pf-aluno) td.nm[data-alid]{cursor:pointer}'
+    +'body:not(.pf-aluno) td.nm[data-alid]:hover{text-decoration:underline;color:var(--cr)}'
     +'.timeline-item{border-left:3px solid rgba(121,20,40,.15);padding:8px 12px;margin-left:6px;margin-bottom:8px}';
   document.head.appendChild(st);
 })();
 
 // ── Nome de aluna clicável abre o perfil (só Diretoria) ──
 document.addEventListener('click',function(e){
-  if(S.perfil!=='gestao')return;
+  if(['gestao','pedagogico','financeiro','comercial'].indexOf(S.perfil)<0)return;
   if(!e.target||!e.target.closest)return;
   if(e.target.closest('button, a, input, select, label'))return;
   var td=e.target.closest('td.nm[data-alid]');
@@ -5423,7 +5456,7 @@ function abrirFichaAluna(id){
   if(pt)pt.textContent='👤 '+al.nome;
   var a=document.getElementById('tb-actions');
   a.innerHTML='<button class="btn btn-ghost btn-sm" onclick="goPage(\'alunos\')"><i class="ti ti-arrow-left"></i> Voltar</button>'
-    +'<button class="btn btn-primary btn-sm" onclick="openEditAluna(\''+id+'\')"><i class="ti ti-pencil"></i> Editar dados</button>';
+    +'<button class="btn btn-primary btn-sm" onclick="openEditAluna(\''+id+'\')"><i class="ti ti-pencil"></i> Editar</button>';
   var c=document.getElementById('pc');
 
   atualizarDiasInadimplente();
@@ -5574,7 +5607,7 @@ async function carregarModulosExtrasDB(){
     if(r4.error)console.warn('Tabela relatorios:',r4.error.message);
   }catch(e){console.warn('relatorios:',e);}
   try{var r5=await sb.from('pagamentos').select('*');
-    if(r5.data&&r5.data.length)PAGAMENTOS=r5.data.map(function(p){return {id:p.id,alunoId:p.aluno_id||'',valor:parseFloat(p.valor||0),data:p.data||''};});
+    if(r5.data&&r5.data.length)PAGAMENTOS=r5.data.map(function(p){return {id:p.id,alunoId:p.aluno_id||'',valor:parseFloat(p.valor||0),data:p.data||'',forma:p.forma||'',obs:p.obs||'',mesRef:p.mes_ref||''};});
     if(r5.error)console.warn('Tabela pagamentos:',r5.error.message);
   }catch(e){console.warn('pagamentos:',e);}
 }
@@ -6198,108 +6231,265 @@ document.head.appendChild(style);
 </script>
 <script>
 // ══════════════════════════════════════════════════════
-// TEMA DE NATAL 2026  (para desligar antes: mude NATAL_FIM para uma data passada)
+// NOVOS RECURSOS (dez/2026): gênero, habilidades, perfil, relatório automático, registro de pagamentos
 // ══════════════════════════════════════════════════════
-var NATAL_FIM=new Date(2027,0,10);
-function natalOn(){
-  try{var q=location.search;if(/[?&]natal=0/.test(q))return false;if(/[?&]natal=1/.test(q))return true;}catch(e){}
-  return new Date()<NATAL_FIM;
+function ehHomem(al){return !!al&&/^homem|^masc/i.test(String(al.sexo||''));}
+function brlG(v){return 'R$ '+(v||0).toLocaleString('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:2});}
+function alunoLogado(){return ALUNOS.find(function(a){return a.id===S.alunoId;});}
+
+// ── 1. Linguagem no masculino para alunos homens (área do aluno) ──
+var _TROCAS_M=[[/Bem-vinda/g,'Bem-vindo'],[/bem-vinda/g,'bem-vindo'],[/Obrigada/g,'Obrigado'],[/obrigada/g,'obrigado'],
+  [/\bAluna\b/g,'Aluno'],[/\baluna\b/g,'aluno'],[/\bAlunas\b/g,'Alunos'],[/\balunas\b/g,'alunos'],
+  [/\bpronta\b/g,'pronto'],[/\batrasada\b/g,'atrasado'],[/\bAtrasada\b/g,'Atrasado'],[/\bmatriculada\b/g,'matriculado'],[/\bcadastrada\b/g,'cadastrado'],
+  [/\bsozinha\b/g,'sozinho'],[/\banimada\b/g,'animado'],[/\bconcentrada\b/g,'concentrado'],[/\bquerida\b/g,'querido'],[/\bQuerida\b/g,'Querido']];
+function _generoTexto(t){_TROCAS_M.forEach(function(r){t=t.replace(r[0],r[1]);});return t;}
+function aplicarGeneroAluno(root){
+  if(!root||root.classList.contains('hidden'))return;
+  var al=alunoLogado(); if(!ehHomem(al))return;
+  var w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,null),n,lista=[];
+  while((n=w.nextNode())){var p=n.parentNode&&n.parentNode.nodeName; if(p==='SCRIPT'||p==='STYLE'||p==='TEXTAREA')continue; lista.push(n);}
+  lista.forEach(function(n){var v=_generoTexto(n.nodeValue); if(v!==n.nodeValue)n.nodeValue=v;});
 }
-if(natalOn()) document.body.classList.add('natal');
 (function(){
-  var t=document.querySelector('.login-tagline'); if(t&&natalOn()) t.textContent='🎄 Feliz Natal 🎁';
-  var b=document.querySelector('.alu-brand'); if(b&&natalOn()) b.textContent='🎄 A Menina que Ensina Inglês ✨';
+  var raiz=document.getElementById('screen-aluno'); if(!raiz)return;
+  var busy=false;
+  new MutationObserver(function(){ if(busy)return; busy=true; try{aplicarGeneroAluno(raiz);}finally{setTimeout(function(){busy=false;},0);} })
+    .observe(raiz,{childList:true,subtree:true});
 })();
 
-// Calendário de dezembro + aviso do recesso (home do aluno). Some sozinho em 04/01/2027.
-function natalCalendarioHtml(al){
-  if(new Date()>=new Date(2027,0,4)) return '';
-  var dias=['DOM','SEG','TER','QUA','QUI','SEX','SÁB'];
-  // dias da semana em que a aluna tem aula
-  var semAula={};
-  Object.keys(HORARIOS).forEach(function(k){
-    if(!slotTemAluno(HORARIOS[k],al.id)) return;
-    var i=DIA_IDX[k.split('_')[1]]; if(i!==undefined) semAula[i]=true;
-  });
-  var perdidas=[];
-  for(var d=new Date(2026,11,21);d<=RECESSO_FIM;d.setDate(d.getDate()+1)){
-    if(semAula[d.getDay()]) perdidas.push(new Date(d));
-  }
-  function fmt(x){return ['dom','seg','ter','qua','qui','sex','sáb'][x.getDay()]+' '+('0'+x.getDate()).slice(-2)+'/'+('0'+(x.getMonth()+1)).slice(-2);}
-  var g=dias.map(function(n){return '<div class="nat-cal-dow">'+n+'</div>';}).join('');
-  var off=new Date(2026,11,1).getDay();
-  for(var i=0;i<off;i++) g+='<div class="nat-d vazio"></div>';
-  for(var n=1;n<=31;n++){
-    var dt=new Date(2026,11,n), dw=dt.getDay();
-    var cls='nat-d'+(dw===0?' dom':'')+(n>=21?' rec':'');
-    var lbl=n===21?'início':n===25?'natal':n===31?'réveillon':'';
-    g+='<div class="'+cls+'">'+n+(lbl?'<small>'+lbl+'</small>':'')+((n>=21&&semAula[dw])?'<span class="nat-aula" title="dia em que você teria aula"></span>':'')+'</div>';
-  }
-  [1,2].forEach(function(n){
-    var dt=new Date(2027,0,n);
-    g+='<div class="nat-d jan">'+n+'<small>jan</small>'+(semAula[dt.getDay()]?'<span class="nat-aula"></span>':'')+'</div>';
-  });
-  var aulasTxt='';
-  if(perdidas.length){
-    aulasTxt='<div style="margin-top:6px"><b>Suas aulas que caem no recesso ('+perdidas.length+'):</b> '+perdidas.map(fmt).join(', ')+'. <span style="opacity:.75">(os pontinhos dourados no calendário)</span></div>';
-  }
-  return '<div class="nat-cal"><div class="nat-cal-bola"></div>'
-    +'<div class="nat-cal-top"><h3>Dezembro</h3><span>2026</span></div>'
-    +'<div class="nat-cal-grid">'+g+'</div>'
-    +'<div class="nat-rec-banner"><div><div class="nr-a">Christmas Holiday · Recesso de fim de ano</div><div class="nr-b">21/12 <i>a</i> 03/01</div></div>'
-    +'<div class="nr-c"><b>14 dias sem aulas.</b> Tempo de descansar e celebrar com quem a gente ama. As aulas voltam dia 04 de janeiro ✦ 🎄</div></div>'
-    +'<div class="nat-aviso">🎁 <b>Quer repor ou adiantar suas aulas?</b> Avise sua teacher o quanto antes para combinarem os horários.'+aulasTxt+'</div>'
+// ── 2. Habilidades (gráfico de pontos fortes e fracos) ──
+var HABS=[['speaking','Speaking'],['listening','Listening'],['reading','Reading'],['writing','Writing'],['grammar','Grammar'],['vocabulary','Vocabulary']];
+function habNivel(v){return v>=7.5?{t:'Muito bem',c:'#2c7a52',b:'rgba(60,150,100,.14)'}:v>=5.5?{t:'Em evolução',c:'#a16207',b:'rgba(234,179,8,.18)'}:{t:'Precisa de atenção',c:'#991b1b',b:'rgba(239,68,68,.14)'};}
+function habTemDados(al){return !!(al&&al.habil&&al.habil.v&&Object.keys(al.habil.v).length);}
+function radarSvg(vals){
+  var N=HABS.length,cx=150,cy=140,R=95,p=[];
+  function pt(i,r){var a=-Math.PI/2+i*2*Math.PI/N;return [cx+r*Math.cos(a),cy+r*Math.sin(a)];}
+  var g='';
+  [2,4,6,8,10].forEach(function(l){g+='<polygon points="'+HABS.map(function(h,i){return pt(i,R*l/10).join(',');}).join(' ')+'" fill="none" stroke="rgba(121,20,40,.14)" stroke-width="1"/>';});
+  HABS.forEach(function(h,i){var q=pt(i,R);g+='<line x1="'+cx+'" y1="'+cy+'" x2="'+q[0]+'" y2="'+q[1]+'" stroke="rgba(121,20,40,.12)"/>';});
+  var poly=HABS.map(function(h,i){return pt(i,R*Math.max(0,Math.min(10,vals[h[0]]||0))/10).join(',');}).join(' ');
+  g+='<polygon points="'+poly+'" fill="rgba(188,85,114,.35)" stroke="#791428" stroke-width="2.2" stroke-linejoin="round"/>';
+  HABS.forEach(function(h,i){var q=pt(i,R*Math.max(0,Math.min(10,vals[h[0]]||0))/10);g+='<circle cx="'+q[0]+'" cy="'+q[1]+'" r="4" fill="#791428" stroke="#fff" stroke-width="1.5"/>';
+    var l=pt(i,R+22);g+='<text x="'+l[0]+'" y="'+(l[1]+4)+'" text-anchor="'+(Math.abs(l[0]-cx)<8?'middle':l[0]>cx?'start':'end')+'" font-size="11" font-weight="700" fill="#461017" font-family="Red Hat Display,sans-serif">'+h[1]+'</text>';});
+  return '<svg viewBox="-40 0 380 280" style="width:100%;max-width:320px;height:auto">'+g+'</svg>';
+}
+function habilidadesCardHtml(al,opts){
+  opts=opts||{};
+  var h=habTemDados(al)?al.habil.v:null;
+  var titulo=opts.aluno?'Meu nível por habilidade':'Nível por habilidade';
+  var head='<div class="ch"><i class="ti ti-chart-radar"></i><h3>📊 '+titulo+'</h3>'+(opts.avaliar?'<button class="cha" onclick="openAvaliarHab(\''+al.id+'\')">✏️ Avaliar</button>':'')+'</div>';
+  if(!h)return '<div class="card" id="card-habil">'+head+'<div style="padding:8px 16px 18px;font-size:13px;color:var(--crose)">'+(opts.aluno?'Sua teacher ainda vai avaliar suas habilidades. Assim que ela avaliar, seu gráfico aparece aqui.':'Ainda sem avaliação. Clique em "Avaliar" para registrar as notas de cada habilidade.')+'</div></div>';
+  var fortes=HABS.filter(function(x){return h[x[0]]>=7.5;}),fracas=HABS.filter(function(x){return h[x[0]]<5.5;});
+  var barras=HABS.map(function(x){var v=h[x[0]]||0,n=habNivel(v);
+    return '<div style="margin-bottom:9px"><div style="display:flex;justify-content:space-between;font-size:12px;margin-bottom:3px"><b>'+x[1]+'</b><span style="color:'+n.c+';font-weight:700">'+v+'/10 · '+n.t+'</span></div>'
+      +'<div style="height:8px;border-radius:99px;background:rgba(121,20,40,.08);overflow:hidden"><div style="height:100%;width:'+(v*10)+'%;background:'+(v>=7.5?'#3c9664':v>=5.5?'#e0a800':'#c0392b')+';border-radius:99px"></div></div></div>';}).join('');
+  var resumo='<div style="font-size:12.5px;line-height:1.6;margin-top:6px">'
+    +(fortes.length?'<div>✅ <b>Indo muito bem em:</b> '+fortes.map(function(x){return x[1];}).join(', ')+'</div>':'')
+    +(fracas.length?'<div>🎯 <b>Para reforçar:</b> '+fracas.map(function(x){return x[1];}).join(', ')+'</div>':'<div>🎯 Nenhuma habilidade com nota baixa. Continue assim!</div>')
     +'</div>';
+  return '<div class="card" id="card-habil">'+head+'<div style="display:flex;gap:18px;flex-wrap:wrap;align-items:center;padding:0 16px 16px">'
+    +'<div style="flex:1 1 260px;text-align:center">'+radarSvg(h)+'</div>'
+    +'<div style="flex:1 1 260px">'+barras+resumo
+    +'<div style="font-size:10.5px;color:var(--crose);margin-top:8px">Avaliado'+(opts.aluno&&ehHomem(al)?'':'')+' em '+fmtDateBr((al.habil&&al.habil.data)||'')+(al.habil&&al.habil.por?' por '+al.habil.por:'')+'</div></div></div></div>';
+}
+var _origAluDash2=renderAluDash;
+renderAluDash=function(c){_origAluDash2(c);var al=alunoLogado();if(al)c.insertAdjacentHTML('beforeend',habilidadesCardHtml(al,{aluno:true}));};
+var _origAluProg2=renderAluProgresso;
+renderAluProgresso=function(c){_origAluProg2(c);var al=alunoLogado();if(al)c.insertAdjacentHTML('beforeend',habilidadesCardHtml(al,{aluno:true}));};
+
+function openAvaliarHab(id){
+  var al=ALUNOS.find(function(a){return a.id===id;}); if(!al)return;
+  var v=(al.habil&&al.habil.v)||{};
+  openModal('<div class="mhdr"><h2>Avaliar habilidades</h2><button class="mclose" onclick="closeModal()">✕</button></div>'
+    +'<div style="font-size:12px;color:var(--crose);margin-bottom:12px">'+al.nome+' · nota de 0 a 10 para cada habilidade</div>'
+    +HABS.map(function(x){var val=(v[x[0]]!=null?v[x[0]]:5);
+      return '<div class="fg" style="margin-bottom:12px"><label style="display:flex;justify-content:space-between"><span>'+x[1]+'</span><b id="hv-'+x[0]+'">'+val+'</b></label>'
+        +'<input type="range" min="0" max="10" step="0.5" value="'+val+'" id="hab-'+x[0]+'" oninput="document.getElementById(\'hv-'+x[0]+'\').textContent=this.value" style="padding:0;border:none"></div>';}).join('')
+    +'<div class="mftr"><button class="btn btn-ghost" onclick="closeModal()">Cancelar</button><button class="btn btn-primary" onclick="salvarAvaliacaoHab(\''+id+'\')">Salvar avaliação</button></div>');
+}
+function salvarAvaliacaoHab(id){
+  var al=ALUNOS.find(function(a){return a.id===id;}); if(!al)return;
+  var v={}; HABS.forEach(function(x){v[x[0]]=parseFloat(document.getElementById('hab-'+x[0]).value)||0;});
+  al.habil={v:v,data:hojeISO(),por:S.userName||''};
+  salvarAlunaDB(al); closeModal(); showToast('Avaliação salva! ✅');
+  if(S.page==='ficha-aluna'&&window._fichaAlunaId===id)abrirFichaAluna(id);
 }
 
-// Carta de Natal (GIF) ao entrar + música de 30s (uma vez por abertura, sem repetir)
-var _natalAudio=null;
-function natalCarta(){
-  if(!natalOn()||document.getElementById('nat-carta')) return;
-  var d=document.createElement('div'); d.id='nat-carta';
-  d.innerHTML='<div class="nc-box"><img src="natal/carta.gif?'+Date.now()+'" alt="Merry Christmas" onerror="this.style.display=\'none\'">'
-    +'<div class="nc-txt">🎅🏼 Feliz Natal! ✨</div><button class="nc-btn" type="button">Abrir a plataforma 🎁</button></div>';
-  function fechar(){ if(d.parentNode) d.parentNode.removeChild(d); }
-  d.querySelector('.nc-btn').addEventListener('click',fechar);
-  d.addEventListener('click',function(e){ if(e.target===d) fechar(); });
-  document.body.appendChild(d);
+// ── 3. Perfil do aluno: abre para toda a equipe administrativa, com "Editar" ──
+var PERFIS_FICHA=['gestao','pedagogico','financeiro','comercial'];
+var _origFicha=abrirFichaAluna;
+abrirFichaAluna=function(id){
+  _origFicha(id);
+  var al=ALUNOS.find(function(x){return x.id===id;}); if(!al)return;
+  var a=document.getElementById('tb-actions'),c=document.getElementById('pc');
+  a.insertAdjacentHTML('beforeend','<button class="btn btn-ghost btn-sm" onclick="gerarRelatorioAluno(\''+id+'\')"><i class="ti ti-file-report"></i> Gerar relatório</button>'
+    +(S.perfil==='gestao'||S.perfil==='financeiro'?'<button class="btn btn-ghost btn-sm" onclick="mRegPagAluno(\''+id+'\')"><i class="ti ti-cash"></i> Registrar pagamento</button>':''));
+  var sg=c.querySelector('.sg'); if(sg)sg.insertAdjacentHTML('afterend',habilidadesCardHtml(al,{avaliar:true}));
+};
+
+// ── 4. Relatório automático do aluno ──
+function dadosRelatorio(al){
+  var hoje=new Date(),ini=new Date(hoje.getTime()-30*864e5).toISOString().split('T')[0];
+  var aulas=AULAS.filter(function(r){return r.alunoId===al.id;}).sort(function(x,y){return (y.data||'').localeCompare(x.data||'');});
+  var rec=aulas.filter(function(r){return (r.data||'')>=ini;});
+  var pres=rec.filter(function(r){return r.presenca==='Presente';}).length,falt=rec.filter(function(r){return r.presenca==='Faltou';}).length;
+  var h=habTemDados(al)?al.habil.v:null;
+  var fortes=h?HABS.filter(function(x){return h[x[0]]>=7.5;}).map(function(x){return x[1];}):[];
+  var fracas=h?HABS.filter(function(x){return h[x[0]]<5.5;}).map(function(x){return x[1];}):[];
+  var prog=al.planoProgresso||[]; var pctPlano=al.planoHtml?Math.min(100,Math.round(prog.length/30*100)):null;
+  var pg=PAGAMENTOS.filter(function(p){return p.alunoId===al.id;}).sort(function(x,y){return (y.data||'').localeCompare(x.data||'');});
+  var atencao=[];
+  if(al.freq<85)atencao.push('Frequência abaixo de 85% ('+al.freq+'%)');
+  if(falt>=2)atencao.push(falt+' faltas nos últimos 30 dias');
+  if(al.fin==='Atrasado')atencao.push('Mensalidade em atraso'+(al.diasInadimplente?' ('+al.diasInadimplente+' dias)':''));
+  if(fracas.length)atencao.push('Habilidades com nota baixa: '+fracas.join(', '));
+  if(al.avisoCancelamento)atencao.push('Avisou que pretende cancelar');
+  if(!h)atencao.push('Habilidades ainda não avaliadas pela teacher');
+  var passos=[]; if(fracas.length)passos.push('Reforçar '+fracas.join(' e ')+' nas próximas aulas');
+  if(al.freq<85)passos.push('Conversar com '+(ehHomem(al)?'o aluno':'a aluna')+' sobre a rotina de aulas');
+  if(al.fin==='Atrasado')passos.push('Acionar cobrança');
+  if(!passos.length)passos.push('Manter o ritmo atual');
+  return {al:al,teacher:(getTeacher(al.teacherId)||{}).nome||'-',aulas:aulas,rec:rec,pres:pres,falt:falt,h:h,fortes:fortes,fracas:fracas,pctPlano:pctPlano,pg:pg,atencao:atencao,passos:passos,
+    ultimos:aulas.slice(0,5).map(function(r){return fmtDateBr(r.data)+': '+((r.topico||r.conteudo||'aula registrada')+(r.pagina?' (pág. '+r.pagina+')':''));}),
+    fin:(S.perfil==='gestao'||S.perfil==='financeiro')};
 }
-function natalMusica(){
-  if(!natalOn()) return;
-  try{ if(sessionStorage.getItem('natalMusicaTocou')) return; }catch(e){}
-  try{
-    var a=new Audio('natal/christmas-30s.mp3'); a.loop=false; a.volume=.7; _natalAudio=a;
-    var btn=null;
-    function limpar(){ if(btn&&btn.parentNode) btn.parentNode.removeChild(btn); btn=null; }
-    a.addEventListener('ended',limpar);
-    var pr=a.play();
-    function marcar(){
-      try{sessionStorage.setItem('natalMusicaTocou','1');}catch(e){}
-      btn=document.createElement('button'); btn.id='nat-mute'; btn.type='button'; btn.textContent='🔊 Música';
-      btn.addEventListener('click',function(){ if(a.paused){a.play();btn.textContent='🔊 Música';}else{a.pause();btn.textContent='🔇 Música';} });
-      document.body.appendChild(btn);
-    }
-    if(pr&&pr.then) pr.then(marcar).catch(function(){ _natalAudio=null; }); else marcar();
-  }catch(e){}
+function relatorioTexto(d){
+  var al=d.al,L=[];
+  L.push('RELATÓRIO '+(ehHomem(al)?'DO ALUNO':'DA ALUNA')+': '+al.nome.toUpperCase());
+  L.push('Gerado em '+new Date().toLocaleDateString('pt-BR')+' · Teacher: '+d.teacher+' · Nível: '+al.nivel+' · Plano: '+al.plano);
+  L.push('');L.push('PRESENÇA (últimos 30 dias)');
+  L.push('Aulas registradas: '+d.rec.length+' · Presenças: '+d.pres+' · Faltas: '+d.falt+' · Frequência geral: '+al.freq+'%');
+  if(d.pctPlano!==null)L.push('Plano de estudos: '+d.pctPlano+'% concluído');
+  L.push('');L.push('ÚLTIMAS AULAS');
+  (d.ultimos.length?d.ultimos:['Nenhuma aula registrada']).forEach(function(x){L.push('- '+x);});
+  L.push('');L.push('HABILIDADES');
+  if(d.h){HABS.forEach(function(x){L.push('- '+x[1]+': '+d.h[x[0]]+'/10 ('+habNivel(d.h[x[0]]).t+')');});
+    if(d.fortes.length)L.push('Pontos fortes: '+d.fortes.join(', '));if(d.fracas.length)L.push('Para reforçar: '+d.fracas.join(', '));}
+  else L.push('Ainda não avaliadas.');
+  if(d.fin){L.push('');L.push('FINANCEIRO');L.push('Situação: '+(al.fin||'-')+' · Valor: R$ '+al.valor+' · Vencimento: dia '+al.venc);
+    L.push('Último pagamento: '+(d.pg[0]?fmtDateBr(d.pg[0].data)+' (R$ '+d.pg[0].valor+')':'sem registro'));}
+  L.push('');L.push('PONTOS DE ATENÇÃO');(d.atencao.length?d.atencao:['Nenhum ponto de atenção']).forEach(function(x){L.push('- '+x);});
+  L.push('');L.push('PRÓXIMOS PASSOS');d.passos.forEach(function(x){L.push('- '+x);});
+  return L.join('\n');
 }
-function natalParar(){
-  try{ if(_natalAudio){_natalAudio.pause();_natalAudio=null;} }catch(e){}
-  var m=document.getElementById('nat-mute'); if(m&&m.parentNode) m.parentNode.removeChild(m);
-  var c=document.getElementById('nat-carta'); if(c&&c.parentNode) c.parentNode.removeChild(c);
+function relatorioHtml(d){
+  var al=d.al;
+  function sec(t,b){return '<h3 style="font-family:\'DM Serif Display\',serif;font-weight:400;font-size:19px;color:#791428;margin:18px 0 6px;border-bottom:1px solid rgba(121,20,40,.15);padding-bottom:4px">'+t+'</h3>'+b;}
+  function li(a){return '<ul style="margin:0;padding-left:18px;font-size:13px;line-height:1.7">'+a.map(function(x){return '<li>'+x+'</li>';}).join('')+'</ul>';}
+  return '<div style="font-family:\'Red Hat Display\',sans-serif;color:#461017">'
+    +'<div style="font-family:\'DM Serif Display\',serif;font-size:26px;color:#791428">'+al.nome+'</div>'
+    +'<div style="font-size:12px;color:#BC5572">Relatório automático · '+new Date().toLocaleDateString('pt-BR')+' · Teacher: '+d.teacher+' · Nível '+al.nivel+' · '+al.plano+'</div>'
+    +sec('Presença e andamento','<div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:6px">'
+      +[['Frequência',al.freq+'%'],['Aulas (30 dias)',d.rec.length],['Presenças',d.pres],['Faltas',d.falt]].concat(d.pctPlano!==null?[['Plano de estudos',d.pctPlano+'%']]:[]).map(function(k){return '<div style="background:#f6eeeb;border-radius:14px;padding:8px 14px;min-width:90px"><div style="font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:#8a6a72;font-weight:700">'+k[0]+'</div><div style="font-family:\'DM Serif Display\',serif;font-size:24px">'+k[1]+'</div></div>';}).join('')+'</div>')
+    +sec('Últimas aulas',li(d.ultimos.length?d.ultimos:['Nenhuma aula registrada']))
+    +sec('Habilidades',d.h?('<div style="text-align:center">'+radarSvg(d.h)+'</div>'+(d.fortes.length?'<div style="font-size:13px">✅ <b>Pontos fortes:</b> '+d.fortes.join(', ')+'</div>':'')+(d.fracas.length?'<div style="font-size:13px">🎯 <b>Para reforçar:</b> '+d.fracas.join(', ')+'</div>':'')):'<div style="font-size:13px;color:#8a6a72">Ainda não avaliadas pela teacher.</div>')
+    +(d.fin?sec('Financeiro',li(['Situação: '+(al.fin||'-')+' · R$ '+al.valor+' · vencimento dia '+al.venc,'Último pagamento: '+(d.pg[0]?fmtDateBr(d.pg[0].data)+' (R$ '+d.pg[0].valor+')':'sem registro')])):'')
+    +sec('Pontos de atenção',li(d.atencao.length?d.atencao:['Nenhum ponto de atenção']))
+    +sec('Próximos passos',li(d.passos))+'</div>';
 }
-(function(){
-  var _la=doLoginAluno;
-  doLoginAluno=function(){
-    var antes=!document.getElementById('screen-aluno').classList.contains('hidden');
-    _la.apply(this,arguments);
-    var depois=!document.getElementById('screen-aluno').classList.contains('hidden');
-    if(depois&&!antes){ natalMusica(); natalCarta(); }
-  };
-  var _ea=entrarApp;
-  entrarApp=function(){ _ea.apply(this,arguments); natalCarta(); };
-  var _lo=doLogout;
-  doLogout=function(){ natalParar(); _lo.apply(this,arguments); };
-})();
+function gerarRelatorioAluno(id){
+  var al=ALUNOS.find(function(x){return x.id===id;}); if(!al)return;
+  var d=dadosRelatorio(al); window._relAlunoDados=d;
+  openModal('<div class="mhdr"><h2>Relatório '+(ehHomem(al)?'do aluno':'da aluna')+'</h2><button class="mclose" onclick="closeModal()">✕</button></div>'
+    +'<div style="max-height:62vh;overflow-y:auto;padding-right:6px">'+relatorioHtml(d)+'</div>'
+    +'<div class="mftr"><button class="btn btn-ghost" onclick="copiarRelatorioAluno()"><i class="ti ti-copy"></i> Copiar texto</button>'
+    +'<button class="btn btn-primary" onclick="imprimirRelatorioAluno()"><i class="ti ti-printer"></i> Imprimir / salvar PDF</button></div>');
+}
+function copiarRelatorioAluno(){
+  var t=relatorioTexto(window._relAlunoDados);
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(function(){showToast('Relatório copiado! 📋');},function(){showToast('Não consegui copiar.');});}
+  else{var ta=document.createElement('textarea');ta.value=t;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');showToast('Relatório copiado! 📋');}catch(e){}document.body.removeChild(ta);}
+}
+function imprimirRelatorioAluno(){
+  var d=window._relAlunoDados; var w=window.open('','_blank'); if(!w){showToast('Libere pop-ups para imprimir.');return;}
+  w.document.write('<!doctype html><meta charset="utf-8"><title>Relatório '+d.al.nome+'</title><body style="max-width:760px;margin:24px auto;padding:0 16px">'+relatorioHtml(d)+'</body>');
+  w.document.close(); setTimeout(function(){w.focus();w.print();},400);
+}
+
+// ── 5. Registro de pagamentos ──
+var FORMAS_PGTO=['Pix','Cartão de crédito','Boleto','Transferência','Wise / internacional','Dinheiro','Outro'];
+TITLES.regpag='Registro de pagamentos';
+[NAVS.gestao,NAVS.financeiro].forEach(function(nav){
+  var i=nav.findIndex(function(x){return x.id==='pagamentos';});
+  if(i>=0)nav.splice(i+1,0,{id:'regpag',l:'Registro de pagamentos',ic:'ti-receipt'});
+});
+var _regFiltro={mes:'',aluno:'',forma:''};
+function renderRegPag(c,a){
+  a.innerHTML='<button class="btn btn-primary btn-sm" onclick="mRegPag()"><i class="ti ti-plus"></i> Registrar pagamento</button>';
+  var meses={}; PAGAMENTOS.forEach(function(p){if(p.data)meses[p.data.slice(0,7)]=1;});
+  var listaMes=Object.keys(meses).sort().reverse();
+  if(_regFiltro.mes===''&&listaMes.length)_regFiltro.mes=hojeISO().slice(0,7);
+  var lista=PAGAMENTOS.filter(function(p){
+    if(_regFiltro.mes&&_regFiltro.mes!=='todos'&&(p.data||'').slice(0,7)!==_regFiltro.mes)return false;
+    if(_regFiltro.aluno&&p.alunoId!==_regFiltro.aluno)return false;
+    if(_regFiltro.forma&&(p.forma||'')!==_regFiltro.forma)return false;return true;
+  }).sort(function(x,y){return (y.data||'').localeCompare(x.data||'');});
+  var total=lista.reduce(function(s,p){return s+(p.valor||0);},0);
+  var nomeMes=function(m){var q=m.split('-');return ['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'][parseInt(q[1],10)-1]+'/'+q[0];};
+  c.innerHTML='<div class="sg g3"><div class="sc ok"><div class="sl">Recebido (filtro)</div><div class="sv">'+brlG(total)+'</div></div>'
+    +'<div class="sc"><div class="sl">Pagamentos</div><div class="sv">'+lista.length+'</div></div>'
+    +'<div class="sc"><div class="sl">Ticket médio</div><div class="sv">'+brlG(lista.length?total/lista.length:0)+'</div></div></div>'
+    +'<div class="card"><div class="ch"><i class="ti ti-receipt"></i><h3>Registro de pagamentos</h3></div>'
+    +'<div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px;padding:0 4px">'
+    +'<select onchange="_regFiltro.mes=this.value;renderRegPag(document.getElementById(\'pc\'),document.getElementById(\'tb-actions\'))" style="padding:9px 12px;border:1.5px solid rgba(121,20,40,.15);border-radius:99px;font-size:13px;background:#fff"><option value="todos">Todos os meses</option>'
+      +listaMes.map(function(m){return '<option value="'+m+'"'+(_regFiltro.mes===m?' selected':'')+'>'+nomeMes(m)+'</option>';}).join('')+'</select>'
+    +'<select onchange="_regFiltro.aluno=this.value;renderRegPag(document.getElementById(\'pc\'),document.getElementById(\'tb-actions\'))" style="padding:9px 12px;border:1.5px solid rgba(121,20,40,.15);border-radius:99px;font-size:13px;background:#fff"><option value="">Todos os alunos</option>'+alunaOpts(_regFiltro.aluno)+'</select>'
+    +'<select onchange="_regFiltro.forma=this.value;renderRegPag(document.getElementById(\'pc\'),document.getElementById(\'tb-actions\'))" style="padding:9px 12px;border:1.5px solid rgba(121,20,40,.15);border-radius:99px;font-size:13px;background:#fff"><option value="">Todas as formas</option>'+FORMAS_PGTO.map(function(f){return '<option'+(_regFiltro.forma===f?' selected':'')+'>'+f+'</option>';}).join('')+'</select></div>'
+    +(lista.length?'<table class="tbl"><tr><th>Data</th><th>Aluno</th><th>Valor</th><th>Forma</th><th>Referente a</th><th>Observação</th><th></th></tr>'
+      +lista.map(function(p){var al=ALUNOS.find(function(x){return x.id===p.alunoId;});
+        return '<tr><td>'+fmtDateBr(p.data)+'</td><td class="nm"'+(al?' data-alid="'+al.id+'"':'')+'>'+(al?al.nome:'(aluno removido)')+'</td><td><b>'+brlG(p.valor)+'</b></td><td>'+(p.forma||'-')+'</td><td>'+(p.mesRef?nomeMes(p.mesRef):'-')+'</td><td style="font-size:12px;color:var(--crose)">'+(p.obs||'')+'</td>'
+          +'<td style="white-space:nowrap"><button class="btn btn-ghost btn-sm" onclick="mRegPag(\''+p.id+'\')"><i class="ti ti-pencil"></i></button><button class="btn btn-ghost btn-sm" style="color:var(--crose)" onclick="excluirRegPag(\''+p.id+'\')"><i class="ti ti-trash"></i></button></td></tr>';}).join('')+'</table>'
+      :'<div style="text-align:center;padding:40px;color:var(--crose)">Nenhum pagamento registrado nesse filtro.</div>')+'</div>';
+}
+function mRegPagAluno(alunoId){mRegPag(null,alunoId);}
+function mRegPag(id,alunoId){
+  var p=id?PAGAMENTOS.find(function(x){return x.id===id;}):null;
+  var alId=p?p.alunoId:(alunoId||''); var al=ALUNOS.find(function(x){return x.id===alId;});
+  var val=p?p.valor:(al?al.valor:'');
+  window._editRegPag=id||null;
+  openModal('<div class="mhdr"><h2>'+(p?'Editar pagamento':'Registrar pagamento')+'</h2><button class="mclose" onclick="closeModal()">✕</button></div>'
+    +'<div class="fgrid"><div class="fg"><label>Aluno</label><select id="rp-aluno" onchange="rpAutoValor()"><option value="">Selecione</option>'+alunaOpts(alId)+'</select></div>'
+    +'<div class="fg"><label>Valor (R$)</label><input id="rp-valor" type="number" step="0.01" value="'+val+'"></div></div>'
+    +'<div class="fgrid"><div class="fg"><label>Data do pagamento</label><input id="rp-data" type="date" value="'+(p?p.data:hojeISO())+'"></div>'
+    +'<div class="fg"><label>Forma</label><select id="rp-forma">'+FORMAS_PGTO.map(function(f){return '<option'+((p&&p.forma===f)?' selected':'')+'>'+f+'</option>';}).join('')+'</select></div></div>'
+    +'<div class="fgrid"><div class="fg"><label>Referente ao mês</label><input id="rp-mes" type="month" value="'+((p&&p.mesRef)||hojeISO().slice(0,7))+'"></div>'
+    +'<div class="fg"><label>Observação</label><input id="rp-obs" value="'+((p&&p.obs)||'').replace(/"/g,'&quot;')+'" placeholder="Ex.: comprovante enviado no WhatsApp"></div></div>'
+    +(p?'':'<label style="display:flex;gap:8px;align-items:center;font-size:12px;margin:6px 0 10px"><input type="checkbox" id="rp-marcar" checked style="width:auto"> Marcar a mensalidade como paga no cadastro do aluno</label>')
+    +'<div class="mftr"><button class="btn btn-ghost" onclick="closeModal()">Cancelar</button><button class="btn btn-primary" onclick="salvarRegPag()">Salvar</button></div>');
+}
+function rpAutoValor(){
+  var al=ALUNOS.find(function(x){return x.id===document.getElementById('rp-aluno').value;});
+  var v=document.getElementById('rp-valor'); if(al&&v&&!window._editRegPag)v.value=al.valor;
+}
+async function salvarRegPag(){
+  var alunoId=document.getElementById('rp-aluno').value, valor=parseFloat(document.getElementById('rp-valor').value), data=document.getElementById('rp-data').value;
+  if(!alunoId){showToast('Escolha o aluno.');return;} if(!(valor>0)){showToast('Informe o valor.');return;} if(!data){showToast('Informe a data.');return;}
+  var campos={alunoId:alunoId,valor:valor,data:data,forma:document.getElementById('rp-forma').value,mesRef:document.getElementById('rp-mes').value,obs:(document.getElementById('rp-obs').value||'').trim()};
+  var p=window._editRegPag?PAGAMENTOS.find(function(x){return x.id===window._editRegPag;}):null;
+  if(p)Object.assign(p,campos); else{p=Object.assign({id:uuid()},campos);PAGAMENTOS.unshift(p);
+    var mk=document.getElementById('rp-marcar'); if(mk&&mk.checked){var al=ALUNOS.find(function(x){return x.id===alunoId;}); if(al){al.fin='Pago';al.finCiclo=data.slice(0,7);salvarAlunaDB(al);}}}
+  await salvarRegPagDB(p); closeModal(); showToast('Pagamento registrado! ✅'); buildNav();
+  if(S.page==='regpag')renderRegPag(document.getElementById('pc'),document.getElementById('tb-actions'));
+  else if(S.page==='ficha-aluna')abrirFichaAluna(window._fichaAlunaId);
+}
+async function salvarRegPagDB(p){
+  if(!sb)return;
+  var row={id:p.id,aluno_id:p.alunoId,valor:p.valor,data:p.data,forma:p.forma||null,obs:p.obs||null,mes_ref:p.mesRef||null};
+  var r=await sb.from('pagamentos').upsert(row,{onConflict:'id'}), falt=[];
+  for(var i=0;i<4&&r.error;i++){var m=/Could not find the '([A-Za-z0-9_]+)' column/.exec(r.error.message||''); if(!m||!(m[1] in row))break; falt.push(m[1]); delete row[m[1]]; r=await sb.from('pagamentos').upsert(row,{onConflict:'id'});}
+  if(r.error)showToast('⚠️ Pagamento NÃO salvo no banco: '+r.error.message);
+  else if(falt.length)showToast('⚠️ Salvou, mas falta rodar o SQL no Supabase para: '+falt.join(', '));
+}
+function excluirRegPag(id){
+  if(!confirm('Excluir este registro de pagamento?'))return;
+  PAGAMENTOS=PAGAMENTOS.filter(function(p){return p.id!==id;});
+  if(sb)sb.from('pagamentos').delete().eq('id',id).then(function(r){if(r.error)showToast('⚠️ '+r.error.message);});
+  renderRegPag(document.getElementById('pc'),document.getElementById('tb-actions'));
+}
+var _origRenderPagamentos=renderPagamentos;
+renderPagamentos=function(s){_origRenderPagamentos(s);var a=document.getElementById('tb-actions');
+  if(a)a.insertAdjacentHTML('beforeend','<button class="btn btn-ghost btn-sm" onclick="goPage(\'regpag\')"><i class="ti ti-receipt"></i> Registro de pagamentos</button><button class="btn btn-primary btn-sm" onclick="mRegPag()"><i class="ti ti-plus"></i> Registrar</button>');};
 </script>
+
 </body>
 </html>
